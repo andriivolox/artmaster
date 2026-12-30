@@ -86,7 +86,6 @@ em{font-style:normal;color:var(--orange)}
 .grid,.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px clamp(16px,1.75vw,30px)}
 .tile,.cover{display:block;position:relative;overflow:hidden;border-radius:var(--radius);background:#262625;isolation:isolate;aspect-ratio:1.5}
 .tile img,.cover img{height:100%;transition:transform .45s cubic-bezier(.19,1,.22,1)}
-.cover .fitness{object-position:50% 21%}
 .service{position:relative}
 .service h3{font-size:clamp(19px,1.54vw,26px);line-height:1.25;margin-top:16px}
 .service h3 a,.movie strong{display:flex;gap:18px;justify-content:space-between;align-items:center}
@@ -156,15 +155,16 @@ dialog[open]{animation:appear .2s ease-out}
 @keyframes appear{from{opacity:.1;transform:translateY(6px)}}
 .stage,.player{position:relative;background:#101010;color:white}
 .stage .big{height:min(73vh,780px);object-fit:contain;touch-action:pan-y pinch-zoom}
-.service-view{width:min(640px,92vw)}
-.service-view .big{height:min(43vh,445px)}
+.service-view{width:min(640px,92vw,max(500px,80dvh))}
+.service-view .stage .big{height:auto;aspect-ratio:3/2}
 .viewer:not(.service-view),.cinema{color:white;background:#141414}
 .stage .switch{position:absolute;inset:50% 15px auto;transform:translateY(-50%);justify-content:space-between;pointer-events:none}
 dialog .round{background:#181818ad;color:white;pointer-events:auto}
 .close{position:absolute;top:14px;right:14px;z-index:2}
 .caption{padding:19px 25px;line-height:1.35}
 .caption span{font-size:14px;white-space:nowrap}
-.service-view .caption{font-size:24px;letter-spacing:-.034em;padding-bottom:9px}
+.service-view .caption{font-size:24px;letter-spacing:-.034em;padding-bottom:9px;flex-wrap:wrap;gap:6px 14px}
+.service-view .caption span{font-size:13px;letter-spacing:0;color:var(--muted)}
 .detail{padding:0 25px 27px}
 .detail p{font-size:16px}
 .detail small{display:block;margin-top:15px;font-size:15px;font-weight:bold}
@@ -278,7 +278,6 @@ dialog .round{background:#181818ad;color:white;pointer-events:auto}
  .fine{gap:12px;flex-wrap:wrap}
  .fine .icon{display:none}
  .stage .big{height:60dvh}
- .service-view .big{height:36dvh}
  .caption,.detail,.talk{padding:18px}
  .caption{gap:12px;font-size:15px}
  .detail{padding-top:0}

@@ -129,8 +129,8 @@ function display(offset) {
   const image = find('.big', viewer);
   image.alt = photo.alt;
   image.src = photo.src;
-  find('.caption b', viewer).textContent = photo.alt;
-  find('.caption span', viewer).textContent = album.length === 1 ? '' : (position + 1) + ' / ' + album.length;
+  find('.caption b', viewer).textContent = photo.title || photo.alt;
+  find('.caption span', viewer).textContent = photo.label || (album.length > 1 ? (position + 1) + ' / ' + album.length : '');
   find('.switch', viewer).hidden = album.length < 2;
 }
 function openPhotos(slides, index, card) {
@@ -151,8 +151,12 @@ if (viewer) {
   bindSlides(viewer, find('.big', viewer), display);
   for (const card of all('.service')) {
     const link = find('a', card);
-    openInstead(link, () => openPhotos(card.dataset.images.split(' ').map(src =>
-      ({src,alt:link.textContent.trim()})), 0, card));
+    openInstead(link, () => openPhotos([{
+      src: link.href,
+      alt: find('img', card).alt,
+      title: link.textContent.trim(),
+      label: 'Візуалізація'
+    }], 0, card));
   }
   for (const tile of all('.tile')) openInstead(tile, () => {
     const tiles = all('.tile:not([hidden])', tile.parentNode);
