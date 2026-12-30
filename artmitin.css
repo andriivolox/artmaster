@@ -120,7 +120,7 @@ em{font-style:normal;color:var(--orange)}
 .story p:not(.eyebrow),.split p:not(.eyebrow),.steps p,.talk p,.detail p{font-size:clamp(17px,1.3vw,21px);letter-spacing:-.019em;line-height:1.6;color:var(--muted)}
 .story .under,.split .btn,.split .under,.detail .btn{margin-top:28px}
 .split .prose:not(.eyebrow){margin:28px 0 15px;font-size:clamp(20px,1.65vw,28px);font-weight:700;line-height:1.4;letter-spacing:-.028em;color:var(--ink)}
-.portrait{aspect-ratio:1.26;border-radius:var(--radius)}
+.portrait{height:auto;border-radius:var(--radius)}
 .stats,.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4vw}
 .stats{padding-block:60px}
 .stats b{font-size:clamp(44px,5vw,76px);display:block;color:var(--orange);letter-spacing:-.06em}
@@ -219,7 +219,6 @@ dialog .round{background:#181818ad;color:white;pointer-events:auto}
  .steps{grid-template-columns:1fr}
  .steps p{max-width:640px}
  .section-head{align-items:baseline}
- .split .portrait{aspect-ratio:4/5}
 }
 @media(max-width:700px){
  :root{--gutter:5%;--bar:66px;--radius:14px}
@@ -260,7 +259,7 @@ dialog .round{background:#181818ad;color:white;pointer-events:auto}
  .service h3{margin-top:13px;font-size:22px}
  .portfolio{grid-template-columns:1fr 1fr;gap:10px}
  .portfolio .tile{aspect-ratio:1}
- .feature .tile,.split .portrait{aspect-ratio:1.35}
+ .feature .tile{aspect-ratio:1.35}
  .under{font-size:15px}
  .story{gap:22px}
  .story h2{margin-top:14px}
