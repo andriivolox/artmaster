@@ -1,1636 +1,225 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>ArtMitin | Фотогалерея зовнішньої реклами - Білборди, LED-екрани, Неонові вивіски</title>
-    <meta name="theme-color" content="#FF6200">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="format-detection" content="telephone=no">
-    <meta name="description" content="Перегляньте фотогалерею ArtMitin: білборди, LED-екрани, неонові вивіски, сітілайти та інші рекламні рішення для вашого бізнесу в Україні.">
-    <meta name="keywords" content="фотогалерея, зовнішня реклама, білборди, LED-екрани, неонові вивіски, вивіски для кафе, сітілайти, світлодіодні екрани, Україна, ArtMitin">
-    <meta name="author" content="ArtMitin">
-    <meta property="og:title" content="ArtMitin | Фотогалерея зовнішньої реклами">
-    <meta property="og:description" content="Ознайомтеся з портфоліо зовнішньої реклами: білборди, неонові вивіски, LED-екрани від ArtMitin.">
-    <meta property="og:image" content="https://artmitin.site/assets/images/hero-bg.webp">
-    <meta property="og:url" content="https://artmitin.site/gallery.html">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="uk_UA">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="ArtMitin | Фотогалерея зовнішньої реклами">
-    <meta name="twitter:description" content="Перегляньте наші рекламні проєкти: білборди, LED-екрани, неонові вивіски та більше від ArtMitin.">
-    <meta name="twitter:image" content="https://artmitin.site/assets/images/hero-bg.webp">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://artmitin.site/gallery.html">
-    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
-    <link rel="icon" type="image/png" href="assets/images/favicon-96x96.png" sizes="96x96">
-    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
-    <meta name="apple-mobile-web-app-title" content="ArtMitin">
-    <link rel="manifest" href="assets/images/site.webmanifest">
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #F8F8F8;
-            color: #1A1A1A;
-            line-height: 1.6;
-            scroll-behavior: smooth;
-        }
-
-        nav {
-            position: sticky;
-            top: 0;
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(10px);
-            padding: 15px 20px;
-            z-index: 1000;
-            transition: background 0.3s;
-        }
-
-        nav.scrolled {
-            background: #FFFFFF;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-        }
-
-        .nav-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            display: flex;
-            align-items: center;
-            text-decoration: none;
-            color: #FF6200;
-            font-family: 'Poppins', sans-serif;
-            font-size: 1.5rem;
-            font-weight: 700;
-        }
-
-        .logo img {
-            width: 40px;
-            margin-right: 10px;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 20px;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: #1A1A1A;
-            font-weight: 600;
-            transition: color 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: #FF6200;
-        }
-
-        .burger {
-            display: none;
-            font-size: 2rem;
-            background: none;
-            border: none;
-            cursor: pointer;
-            color: #1A1A1A;
-            font-weight: 900;
-            text-shadow: 0 0 2px rgba(0, 0, 0, 0.3);
-        }
-
-        .hero {
-            height: 50vh;
-            background: url('assets/images/hero-bg.webp') center/cover no-repeat;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            color: white;
-            text-align: center;
-        }
-
-        .hero-content h1 {
-            font-size: 2.5rem;
-            padding: 0 1rem;
-            font-family: 'Poppins', sans-serif;
-            line-height: 1.3;
-        }
-
-        .hero-content p {
-            font-size: 1.2rem;
-            max-width: 600px;
-            margin: 10px auto 20px;
-        }
-
-        .cta-button {
-            display: inline-block;
-            background: #FF6200;
-            color: #FFFFFF;
-            padding: 12px 24px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: background 0.3s, transform 0.3s;
-        }
-
-        .cta-button:hover {
-            background: #E05500;
-            transform: scale(1.05);
-        }
-
-        .gallery {
-            max-width: 1200px;
-            margin: 40px auto;
-            padding: 0 16px;
-        }
-
-        .gallery-intro {
-            text-align: center;
-            margin-bottom: 30px;
-        }
-
-        .gallery-intro h2 {
-            font-family: 'Poppins', sans-serif;
-            font-size: 2rem;
-            margin-bottom: 15px;
-        }
-
-        .gallery-intro p {
-            color: #666;
-            font-size: 1rem;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .filters {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            margin-bottom: 20px;
-        }
-
-        .filter-button {
-            background: #FFFFFF;
-            border: 1px solid #FF6200;
-            color: #FF6200;
-            padding: 8px 16px;
-            border-radius: 20px;
-            cursor: pointer;
-            font-weight: 600;
-            transition: background 0.3s, color 0.3s;
-        }
-
-        .filter-button.active, .filter-button:hover {
-            background: #FF6200;
-            color: #FFFFFF;
-        }
-
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 20px;
-        }
-
-        .image-item {
-            position: relative;
-            border-radius: 12px;
-            overflow: hidden;
-            background: #000;
-            aspect-ratio: 16 / 9;
-            cursor: pointer;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .image-item:hover {
-            transform: scale(1.05);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-        }
-
-        .image-placeholder img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-        }
-
-        .image-description {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: rgba(0, 0, 0, 0.7);
-            color: #FFFFFF;
-            padding: 10px;
-            font-size: 0.9rem;
-            text-align: center;
-        }
-
-        .modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.8);
-            justify-content: center;
-            align-items: center;
-            z-index: 2000;
-        }
-
-        .modal-content {
-            max-width: 90%;
-            max-height: 90%;
-            border-radius: 12px;
-        }
-
-        .close-modal {
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            background: #FF6200;
-            color: #FFFFFF;
-            border: none;
-            border-radius: 50%;
-            width: 30px;
-            height: 30px;
-            font-size: 16px;
-            cursor: pointer;
-            line-height: 30px;
-            text-align: center;
-        }
-
-        .load-more {
-            display: block;
-            margin: 20px auto;
-            background: #FF6200;
-            color: #FFFFFF;
-            padding: 12px 24px;
-            border: none;
-            border-radius: 50px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: background 0.3s, transform 0.3s;
-        }
-
-        .load-more:hover {
-            background: #E05500;
-            transform: scale(1.05);
-        }
-
-        footer {
-            background: #1A1A1A;
-            color: #FFFFFF;
-            text-align: center;
-            padding: 30px 20px;
-        }
-
-        .footer-content {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .footer-links {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            margin-bottom: 20px;
-        }
-
-        .footer-links a {
-            color: #FFFFFF;
-            text-decoration: none;
-            font-weight: 600;
-            transition: color 0.3s;
-        }
-
-        .footer-links a:hover {
-            color: #FF6200;
-        }
-
-        .social-links {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            margin-bottom: 20px;
-        }
-
-        .social-links a {
-            color: #FFFFFF;
-            font-size: 1.5rem;
-            transition: color 0.3s;
-        }
-
-        .social-links a:hover {
-            color: #FF6200;
-        }
-
-        @media (max-width: 768px) {
-            .nav-links { gap: 10px; }
-            .nav-links a { font-size: 0.9rem; }
-            .hero-content h1 { font-size: 2rem; }
-            .hero-content p { font-size: 1rem; }
-            .gallery-intro h2 { font-size: 1.8rem; }
-            .filters { flex-wrap: wrap; }
-            .image-description { font-size: 0.8rem; }
-        }
-
-        @media (max-width: 480px) {
-            .nav-content {
-                flex-direction: row;
-                justify-content: space-between;
-                align-items: center;
-            }
-            .logo { order: 1; }
-            .burger { display: block; order: 2; }
-            .nav-links {
-                display: none;
-                flex-direction: column;
-                width: 100%;
-                text-align: center;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                background: #FFFFFF;
-                padding: 20px 0;
-                box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-                font-size: 1.2rem;
-            }
-            .nav-links.active { display: flex; }
-            .nav-links a { padding: 15px 0; font-size: 1.2rem; }
-            .hero-content h1 { font-size: 1.8rem; }
-            .image-description { font-size: 0.7rem; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Портфоліо зовнішньої реклами — ArtMitin</title>
+<meta name="description" content="Перегляньте фото вивісок, неону, фасадів та освітлення від ArtMitin. Добірка робіт і прикладів з фільтрами.">
+<meta name="theme-color" content="#101010">
+<link rel="canonical" href="https://andriivolox.github.io/artmaster/gallery.html">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="manifest" href="assets/images/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ArtMitin">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Портфоліо зовнішньої реклами — ArtMitin">
+<meta property="og:description" content="Перегляньте фото вивісок, неону, фасадів та освітлення від ArtMitin. Добірка робіт і прикладів з фільтрами.">
+<meta property="og:url" content="https://andriivolox.github.io/artmaster/gallery.html">
+<meta property="og:image" content="https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2824%29.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2824%29.jpg">
+<link rel="stylesheet" href="artmitin.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"ImageObject","name":"Світлова вивіска кав’ярні Air Cup","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%282%29.jpg"}},{"@type":"ListItem","position":2,"item":{"@type":"ImageObject","name":"Об’ємний логотип AB Fitness на фасаді","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2824%29.jpg"}},{"@type":"ListItem","position":3,"item":{"@type":"ImageObject","name":"Неонова вивіска бару з келихом","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2860%29.jpg"}},{"@type":"ListItem","position":4,"item":{"@type":"ImageObject","name":"Білий логотип на зеленому панно","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2821%29.jpg"}},{"@type":"ListItem","position":5,"item":{"@type":"ImageObject","name":"Світлова вивіска на розі Family Market","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2822%29.jpg"}},{"@type":"ListItem","position":6,"item":{"@type":"ImageObject","name":"Об’ємні літери та монограма для бару","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2835%29.jpg"}},{"@type":"ListItem","position":7,"item":{"@type":"ImageObject","name":"Неоновий напис Döner із жовтим підкресленням","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2857%29.jpg"}},{"@type":"ListItem","position":8,"item":{"@type":"ImageObject","name":"Виготовлення зеленої об’ємної літери","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2850%29.jpg"}},{"@type":"ListItem","position":9,"item":{"@type":"ImageObject","name":"Контурне освітлення даху","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2812%29.jpg"}},{"@type":"ListItem","position":10,"item":{"@type":"ImageObject","name":"Рукописна вивіска «Продукти»","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2847%29.jpg"}},{"@type":"ListItem","position":11,"item":{"@type":"ImageObject","name":"Світлова арка над входом у заклад","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2818%29.jpg"}},{"@type":"ListItem","position":12,"item":{"@type":"ImageObject","name":"Підсвічені полиці в інтер’єрі","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2823%29.jpg"}},{"@type":"ListItem","position":13,"item":{"@type":"ImageObject","name":"Вечірнє освітлення фасаду та колон","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2816%29.jpg"}},{"@type":"ListItem","position":14,"item":{"@type":"ImageObject","name":"Декоративне підсвічування стійки","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2819%29.jpg"}},{"@type":"ListItem","position":15,"item":{"@type":"ImageObject","name":"Вивіска бару на дерев’яному фасаді","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2829%29.jpg"}},{"@type":"ListItem","position":16,"item":{"@type":"ImageObject","name":"Двоколірний неоновий силует","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2846%29.jpg"}},{"@type":"ListItem","position":17,"item":{"@type":"ImageObject","name":"Фігурний логотип взуттєвого магазину","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2851%29.jpg"}},{"@type":"ListItem","position":18,"item":{"@type":"ImageObject","name":"Вечірнє освітлення біля басейну","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2848%29.jpg"}},{"@type":"ListItem","position":19,"item":{"@type":"ImageObject","name":"Логотип AB Fitness у тренажерному залі","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2825%29.jpg"}},{"@type":"ListItem","position":20,"item":{"@type":"ImageObject","name":"Кутове скління та оздоблення фасаду","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2820%29.jpg"}},{"@type":"ListItem","position":21,"item":{"@type":"ImageObject","name":"Кольорове підсвічування дзеркал у залі","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2826%29.jpg"}},{"@type":"ListItem","position":22,"item":{"@type":"ImageObject","name":"Синє освітлення літньої тераси","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2833%29.jpg"}},{"@type":"ListItem","position":23,"item":{"@type":"ImageObject","name":"Світловий напис «Наш Караван Маркет»","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2840%29.jpg"}},{"@type":"ListItem","position":24,"item":{"@type":"ImageObject","name":"Вивіска Olesi & Gen над вітриною","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%287%29.jpg"}},{"@type":"ListItem","position":25,"item":{"@type":"ImageObject","name":"Об’ємні літери над входом у торговий комплекс","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%281%29.jpg"}},{"@type":"ListItem","position":26,"item":{"@type":"ImageObject","name":"Окремі об’ємні літери перед монтажем","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%283%29.jpg"}},{"@type":"ListItem","position":27,"item":{"@type":"ImageObject","name":"Вхідна група магазину «Наш Караван»","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%284%29.jpg"}},{"@type":"ListItem","position":28,"item":{"@type":"ImageObject","name":"Зворотний бік електронного табло в майстерні","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%285%29.jpg"}},{"@type":"ListItem","position":29,"item":{"@type":"ImageObject","name":"Світловий короб Fresh Roll і підсвічені цифри","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%286%29.jpg"}},{"@type":"ListItem","position":30,"item":{"@type":"ImageObject","name":"Вивіска Olesi & Gen з увімкненим підсвічуванням","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%288%29.jpg"}},{"@type":"ListItem","position":31,"item":{"@type":"ImageObject","name":"Вхід до магазину до завершення облицювання","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%289%29.jpg"}},{"@type":"ListItem","position":32,"item":{"@type":"ImageObject","name":"Монтаж облицювання вхідної групи","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2810%29.jpg"}},{"@type":"ListItem","position":33,"item":{"@type":"ImageObject","name":"Каркас фасаду біля сходів","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2811%29.jpg"}},{"@type":"ListItem","position":34,"item":{"@type":"ImageObject","name":"Фасадна реклама магазину «Наш Караван»","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2813%29.jpg"}},{"@type":"ListItem","position":35,"item":{"@type":"ImageObject","name":"Виготовлення елементів вивіски в майстерні","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2814%29.jpg"}},{"@type":"ListItem","position":36,"item":{"@type":"ImageObject","name":"Зелене підсвічування входу","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2815%29.jpg"}},{"@type":"ListItem","position":37,"item":{"@type":"ImageObject","name":"Облицювання фасаду чорними та червоними панелями","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2817%29.jpg"}},{"@type":"ListItem","position":38,"item":{"@type":"ImageObject","name":"Збирання вивіски «Наш Караван»","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2827%29.jpg"}},{"@type":"ListItem","position":39,"item":{"@type":"ImageObject","name":"Освітлення літнього майданчика","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2828%29.jpg"}},{"@type":"ListItem","position":40,"item":{"@type":"ImageObject","name":"Контурне освітлення кутового входу","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2830%29.jpg"}},{"@type":"ListItem","position":41,"item":{"@type":"ImageObject","name":"Вертикальна різнокольорова вивіска NEON","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2831%29.jpg"}},{"@type":"ListItem","position":42,"item":{"@type":"ImageObject","name":"Декоративна конструкція серед квітів","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2832%29.jpg"}},{"@type":"ListItem","position":43,"item":{"@type":"ImageObject","name":"Тепле освітлення літньої тераси","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2834%29.jpg"}},{"@type":"ListItem","position":44,"item":{"@type":"ImageObject","name":"Декоративна світлова куля","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2836%29.jpg"}},{"@type":"ListItem","position":45,"item":{"@type":"ImageObject","name":"Підсвічування ніші в інтер’єрі","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2837%29.jpg"}},{"@type":"ListItem","position":46,"item":{"@type":"ImageObject","name":"Контури літер і логотипа на робочій поверхні","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2838%29.jpg"}},{"@type":"ListItem","position":47,"item":{"@type":"ImageObject","name":"Освітлені вітрини магазину ввечері","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2839%29.jpg"}},{"@type":"ListItem","position":48,"item":{"@type":"ImageObject","name":"Святкова композиція зі світловими фігурами","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2841%29.jpg"}},{"@type":"ListItem","position":49,"item":{"@type":"ImageObject","name":"Вертикальні об’ємні літери на дерев’яній основі","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2842%29.jpg"}},{"@type":"ListItem","position":50,"item":{"@type":"ImageObject","name":"Фасад маркету взимку","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2843%29.jpg"}},{"@type":"ListItem","position":51,"item":{"@type":"ImageObject","name":"Кругла стійка з підсвічуванням","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2844%29.jpg"}},{"@type":"ListItem","position":52,"item":{"@type":"ImageObject","name":"Оформлення входу та вітрин продуктового маркету","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2845%29.jpg"}},{"@type":"ListItem","position":53,"item":{"@type":"ImageObject","name":"Зелена вивіска D.A.K.S. market","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2849%29.jpg"}},{"@type":"ListItem","position":54,"item":{"@type":"ImageObject","name":"Освітлення довгого фасаду","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2852%29.jpg"}},{"@type":"ListItem","position":55,"item":{"@type":"ImageObject","name":"Світлова завіса на фасаді","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2853%29.jpg"}},{"@type":"ListItem","position":56,"item":{"@type":"ImageObject","name":"Фасад з гірляндами ввечері","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2854%29.jpg"}},{"@type":"ListItem","position":57,"item":{"@type":"ImageObject","name":"Підсвічування вздовж карниза","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2855%29.jpg"}},{"@type":"ListItem","position":58,"item":{"@type":"ImageObject","name":"Кутовий світловий короб із зображенням страви","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2856%29.jpg"}},{"@type":"ListItem","position":59,"item":{"@type":"ImageObject","name":"Підсвічений портал із півмісяцем","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2858%29.jpg"}},{"@type":"ListItem","position":60,"item":{"@type":"ImageObject","name":"Вхідна арка з декоративним півмісяцем","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2859%29.jpg"}},{"@type":"ListItem","position":61,"item":{"@type":"ImageObject","name":"Світловий напис над входом у туристичну агенцію","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2861%29.jpg"}},{"@type":"ListItem","position":62,"item":{"@type":"ImageObject","name":"Освітлення сходів і вхідної групи","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2862%29.jpg"}},{"@type":"ListItem","position":63,"item":{"@type":"ImageObject","name":"Світлий рукописний напис на прозорій основі","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2863%29.jpg"}},{"@type":"ListItem","position":64,"item":{"@type":"ImageObject","name":"Рукописна вивіска в майстерні","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2864%29.jpg"}},{"@type":"ListItem","position":65,"item":{"@type":"ImageObject","name":"Інформаційний стенд із таблицею","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner2025%20%2865%29.jpg"}},{"@type":"ListItem","position":66,"item":{"@type":"ImageObject","name":"Світлова вивіска «Королівський смак»","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner-1.jpg"}},{"@type":"ListItem","position":67,"item":{"@type":"ImageObject","name":"Перевірка підсвічування вивіски в майстерні","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner-2.jpg"}},{"@type":"ListItem","position":68,"item":{"@type":"ImageObject","name":"Вивіска «Королівський смак» на зеленому фасаді","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner-3.jpg"}},{"@type":"ListItem","position":69,"item":{"@type":"ImageObject","name":"Складання фігурного рекламного короба","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner-4.jpg"}},{"@type":"ListItem","position":70,"item":{"@type":"ImageObject","name":"Фасадна вивіска стоматології","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/baner-5.jpg"}},{"@type":"ListItem","position":71,"item":{"@type":"ImageObject","name":"Вакуумне формування пластику","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/printing-1.webp"}},{"@type":"ListItem","position":72,"item":{"@type":"ImageObject","name":"Приклад неонової вивіски для кав’ярні","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/neon-sign-1.webp"}},{"@type":"ListItem","position":73,"item":{"@type":"ImageObject","name":"Приклад світлової вивіски для офісу","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/neon-sign-3.webp"}},{"@type":"ListItem","position":74,"item":{"@type":"ImageObject","name":"Приклад монохромного LED-табло","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/led-screen-1.webp"}},{"@type":"ListItem","position":75,"item":{"@type":"ImageObject","name":"Приклад повноколірного LED-екрана","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/led-screen-2.webp"}},{"@type":"ListItem","position":76,"item":{"@type":"ImageObject","name":"Приклад міського сітілайта","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/city-light-1.webp"}},{"@type":"ListItem","position":77,"item":{"@type":"ImageObject","name":"Приклад об’ємних літер з підсвічуванням","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/volume-sign-1.webp"}},{"@type":"ListItem","position":78,"item":{"@type":"ImageObject","name":"Приклад банера для широкоформатного друку","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/banner-1.webp"}},{"@type":"ListItem","position":79,"item":{"@type":"ImageObject","name":"Приклад рекламного носія в оренду","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/banner-2.webp"}},{"@type":"ListItem","position":80,"item":{"@type":"ImageObject","name":"Приклад лавки з вуличним освітленням","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/furniture-1.webp"}},{"@type":"ListItem","position":81,"item":{"@type":"ImageObject","name":"Приклад компактного світлового короба","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/printing-3.webp"}},{"@type":"ListItem","position":82,"item":{"@type":"ImageObject","name":"Приклад фірмового оформлення АЗС","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/design-1.webp"}},{"@type":"ListItem","position":83,"item":{"@type":"ImageObject","name":"Фрезерування листового матеріалу","contentUrl":"https://andriivolox.github.io/artmaster/assets/images/design-2.webp"}}]}</script>
+<script defer src="artmitin.js"></script>
 </head>
-<body>
-    <nav id="navbar">
-        <div class="nav-content">
-            <a href="index.html" class="logo">
-                <img src="assets/images/favicon-48x48.webp" alt="Логотип ArtMitin" loading="lazy">
-                ArtMitin
-            </a>
-            <button class="burger" aria-label="Відкрити меню">☰</button>
-            <div class="nav-links">
-                <a href="index.html#services">Послуги</a>
-                <a href="about.html">Про нас</a>
-                <a href="video-gallery.html">Відео</a>
-                <a href="contacts.html">Контакти</a>
-            </div>
-        </div>
-    </nav>
-
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Фотогалерея зовнішньої реклами</h1>
-            <p>Перегляньте наші яскраві проєкти: білборди, LED-екрани, неонові вивіски, сітілайти та більше.</p>
-            <a href="tel:+380674290579" class="cta-button">Замовити рекламу</a>
-        </div>
-    </section>
-
-    <section class="gallery">
-        <div class="gallery-intro">
-            <h2>Наші роботи: Білборди, LED-екрани, Неонові вивіски</h2>
-            <p>Ознайомтесь із фотогалереєю наших проєктів зовнішньої реклами. ArtMitin створює ефективні рекламні рішення по всій Україні.</p>
-        </div>
-        <div class="filters">
-            <button class="filter-button active" data-filter="all" aria-label="Показати всі фото">Всі</button>
-            <button class="filter-button" data-filter="billboard" aria-label="Показати білборди">Білборди</button>
-            <button class="filter-button" data-filter="led" aria-label="Показати LED-екрани">LED-екрани</button>
-            <button class="filter-button" data-filter="neon" aria-label="Показати неонові вивіски">Неонові вивіски</button>
-            <button class="filter-button" data-filter="citylight" aria-label="Показати сітілайти">Сітілайти</button>
-            <button class="filter-button" data-filter="other" aria-label="Показати інші проєкти">Інше</button>
-        </div>
-        <div class="gallery-grid" id="gallery-grid">
-            
-            <!-- Банери, вивіски, Білборди, LED екрани 2025 -->
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (1).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 1" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 1</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (2).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 2" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 2</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (3).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 3" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 3</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (4).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 4" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 4</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (5).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 5" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 5</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (6).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 6" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 6</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (7).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 7" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 7</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (8).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 8" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 8</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (9).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 9" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 9</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (10).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 10" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 10</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (11).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 11" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 11</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (12).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 12" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 12</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (13).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 13" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 13</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (14).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 14" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 14</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (15).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 15" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 15</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (16).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 16" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 16</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (17).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 17" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 17</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (18).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 18" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 18</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (19).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 19" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 19</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (20).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 20" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 20</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (21).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 21" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 21</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (22).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 22" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 22</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (23).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 23" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 23</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (24).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 24" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 24</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (25).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 25" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 25</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (26).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 26" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 26</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (27).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 27" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 27</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (28).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 28" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 28</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (29).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 29" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 29</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (30).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 30" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 30</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (31).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 31" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 31</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (32).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 32" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 32</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (33).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 33" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 33</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (34).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 34" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 34</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (35).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 35" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 35</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (36).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 36" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 36</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (37).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 37" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 37</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (38).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 38" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 38</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (39).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 39" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 39</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (40).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 40" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 40</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (41).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 41" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 41</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (42).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 42" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 42</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (43).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 43" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 43</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (44).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 44" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 44</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (45).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 45" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 45</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (46).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 46" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 46</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (47).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 47" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 47</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (48).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 48" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 48</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (49).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 49" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 49</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (50).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 50" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 50</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (51).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 51" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 51</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (52).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 52" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 52</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (53).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 53" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 53</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (54).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 54" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 54</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (55).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 55" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 55</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (56).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 56" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 56</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (57).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 57" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 57</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (58).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 58" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 58</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (59).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 59" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 59</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (60).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 60" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 60</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (61).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 61" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 61</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (62).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 62" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 62</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (63).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 63" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 63</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (64).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 64" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 64</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner2025 (65).jpg" alt="Банери, вивіски, Білборди, LED екрани 2025 - 65" loading="lazy">
-                    <div class="image-description">Банери, вивіски, Білборди, LED екрани 2025 - 65</div>
-                </div>
-            </div>
-            <!-- Банери Смак (Білборди) -->
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner-1.jpg" alt="Банер Смак 1" loading="lazy">
-                    <div class="image-description">Банер Смак 1</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner-2.jpg" alt="Банер Смак 2" loading="lazy">
-                    <div class="image-description">Банер Смак 2</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner-3.jpg" alt="Банер Смак 3" loading="lazy">
-                    <div class="image-description">Банер Смак 3</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner-4.jpg" alt="Банер Смак 4" loading="lazy">
-                    <div class="image-description">Банер Смак 4</div>
-                </div>
-            </div>
-            <!-- Інші проєкти -->
-            <div class="image-item" data-category="other">
-                <div class="image-placeholder">
-                    <img src="assets/images/baner-5.jpg" alt="Банер Стоматологія" loading="lazy">
-                    <div class="image-description">Банер Стоматологія</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="other">
-                <div class="image-placeholder">
-                    <img src="assets/images/printing-1.webp" alt="Вакуумна формовка" loading="lazy">
-                    <div class="image-description">Вакуумна формовка</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="neon">
-                <div class="image-placeholder">
-                    <img src="assets/images/neon-sign-1.webp" alt="Комбіновані вивіски" loading="lazy">
-                    <div class="image-description">Комбіновані вивіски</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="neon">
-                <div class="image-placeholder">
-                    <img src="assets/images/neon-sign-3.webp" alt="Світлові вивіски" loading="lazy">
-                    <div class="image-description">Світлові вивіски</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="led">
-                <div class="image-placeholder">
-                    <img src="assets/images/led-screen-1.webp" alt="LED монохромне табло" loading="lazy">
-                    <div class="image-description">LED монохромне табло</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="led">
-                <div class="image-placeholder">
-                    <img src="assets/images/led-screen-2.webp" alt="Повноколірний вуличний екран" loading="lazy">
-                    <div class="image-description">Повноколірний вуличний екран</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="citylight">
-                <div class="image-placeholder">
-                    <img src="assets/images/city-light-1.webp" alt="Сітілайти" loading="lazy">
-                    <div class="image-description">Сітілайти</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="neon">
-                <div class="image-placeholder">
-                    <img src="assets/images/volume-sign-1.webp" alt="Об’ємні світлові вивіски" loading="lazy">
-                    <div class="image-description">Об’ємні світлові вивіски</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/banner-1.webp" alt="Широкоформатний друк" loading="lazy">
-                    <div class="image-description">Широкоформатний друк</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="billboard">
-                <div class="image-placeholder">
-                    <img src="assets/images/banner-2.webp" alt="Оренда рекламних носіїв" loading="lazy">
-                    <div class="image-description">Оренда рекламних носіїв</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="other">
-                <div class="image-placeholder">
-                    <img src="assets/images/furniture-1.webp" alt="Міські меблі" loading="lazy">
-                    <div class="image-description">Міські меблі</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="other">
-                <div class="image-placeholder">
-                    <img src="assets/images/printing-3.webp" alt="Світлова лаконічна реклама" loading="lazy">
-                    <div class="image-description">Світлова лаконічна реклама</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="other">
-                <div class="image-placeholder">
-                    <img src="assets/images/design-1.webp" alt="Оформлення АЗС" loading="lazy">
-                    <div class="image-description">Оформлення АЗС</div>
-                </div>
-            </div>
-            <div class="image-item" data-category="other">
-                <div class="image-placeholder">
-                    <img src="assets/images/design-2.webp" alt="Фрезерно-гравіювальні послуги" loading="lazy">
-                    <div class="image-description">Фрезерно-гравіювальні послуги</div>
-                </div>
-            </div>
-            <!-- Додайте всі 83 зображення з коректними шляхами -->
-        </div>
-        <button class="load-more" id="load-more" aria-label="Завантажити ще фото">Завантажити ще</button>
-    </section>
-
-    <div class="modal" id="modal">
-        <button class="close-modal" aria-label="Закрити зображення">✖</button>
-        <img class="modal-content" id="modal-image" alt="Зображення проєкту">
-    </div>
-
-    <footer>
-        <div class="footer-content">
-            <div class="footer-links">
-                <a href="index.html#services">Послуги</a>
-                <a href="about.html">Про нас</a>
-                <a href="video-gallery.html">Відео</a>
-                <a href="contacts.html">Контакти</a>
-            </div>
-            <div class="social-links">
-                <a href="https://www.instagram.com/backlight949?utm_source=qr&igsh=bTNneDh3MG9zZXlq" target="_blank" aria-label="Instagram">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.326 3.608 1.301.975.975 1.24 2.242 1.301 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.326 2.633-1.301 3.608-.975.975-2.242 1.24-3.608 1.301-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.326-3.608-1.301-.975-.975-1.24-2.242-1.301-3.608-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.062-1.366.326-2.633 1.301-3.608.975-.975 2.242-1.24 3.608-1.301 1.266-.058 1.646-.07 4.85-.07m0-2.163c-3.259 0-3.667.014-4.947.072-1.453.066-2.877.404-3.943 1.47C2.043 2.609 1.705 4.033 1.639 5.486c-.058 1.28-.072 1.688-.072 4.947s.014 3.667.072 4.947c.066 1.453.404 2.877 1.47 3.943 1.066 1.066 2.49 1.404 3.943 1.47 1.28.058 1.688.072 4.947.072s3.667-.014 4.947-.072c1.453-.066 2.877-.404 3.943-1.47 1.066-1.066 1.404-2.49 1.47-3.943.058-1.28.072-1.688.072-4.947s-.014-3.667-.072-4.947c-.066-1.453-.404-2.877-1.47-3.943-1.066-1.066-2.49-1.404-3.943-1.47-1.28-.058-1.688-.072-4.947-.072zm0 5.838c-3.314 0-6 2.686-6 6s2.686 6 6 6 6-2.686 6-6-2.686-6-6-6zm0 10c-2.209 0-4-1.791-4-4s1.791-4 4-4 4 1.791 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.441s.645 1.441 1.441 1.441 1.441-.645 1.441-1.441-.645-1.441-1.441-1.441z"/>
-                    </svg>
-                </a>
-            </div>
-            <p>© 2025 ArtMitin. Всі права захищено.</p>
-        </div>
-    </footer>
-
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "itemListElement": [
-            {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 1",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (1).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 2",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (2).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 3",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (3).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 4",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (4).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 5",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (5).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 6",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (6).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 7",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (7).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 8",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (8).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 9",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (9).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 10",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (10).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 11",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (11).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 12",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (12).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 13",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (13).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 14",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (14).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 15",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (15).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 16",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (16).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 17",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (17).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 18",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (18).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 19",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (19).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 20",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (20).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 21",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (21).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 22",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (22).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 23",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (23).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 24",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (24).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 25",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (25).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 26",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (26).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 27",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (27).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 28",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (28).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 29",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (29).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 30",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (30).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 31",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (31).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 32",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (32).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 33",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (33).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 34",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (34).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 35",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (35).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 36",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (36).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 37",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (37).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 38",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (38).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 39",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (39).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 40",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (40).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 41",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (41).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 42",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (42).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 43",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (43).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 44",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (44).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 45",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (45).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 46",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (46).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 47",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (47).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 48",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (48).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 49",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (49).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 50",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (50).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 51",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (51).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 52",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (52).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 53",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (53).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 54",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (54).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 55",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (55).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 56",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (56).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 57",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (57).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 58",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (58).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 59",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (59).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 60",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (60).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 61",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (61).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 62",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (62).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 63",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (63).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 64",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (64).jpg",
-        "uploadDate": "2025-01-01"
-    },
-    {
-        "@type": "ImageObject",
-        "name": "Банери, вивіски, Білборди, LED екрани 2025 - 65",
-        "description": "Фотографія білборда для рекламної кампанії від ArtMitin.",
-        "contentUrl": "assets/images/baner2025 (65).jpg",
-        "uploadDate": "2025-01-01"
-    },
-            {
-                "@type": "ImageObject",
-                "name": "Банер Смак 1",
-                "description": "Фотографія білборда для рекламної кампанії Смак від ArtMitin.",
-                "contentUrl": "assets/images/baner-1.jpg",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Банер Смак 2",
-                "description": "Фотографія білборда для рекламної кампанії Смак від ArtMitin.",
-                "contentUrl": "assets/images/baner-2.jpg",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Банер Смак 3",
-                "description": "Фотографія білборда для рекламної кампанії Смак від ArtMitin.",
-                "contentUrl": "assets/images/baner-3.jpg",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Банер Смак 4",
-                "description": "Фотографія білборда для рекламної кампанії Смак від ArtMitin.",
-                "contentUrl": "assets/images/baner-4.jpg",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Банер Стоматологія",
-                "description": "Фотографія рекламного банера для стоматологічної клініки від ArtMitin.",
-                "contentUrl": "assets/images/baner-5.jpg",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Вакуумна формовка",
-                "description": "Приклад вакуумної формовки для рекламних конструкцій від ArtMitin.",
-                "contentUrl": "assets/images/printing-1.webp",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Комбіновані вивіски",
-                "description": "Фотографія комбінованої неонової вивіски від ArtMitin.",
-                "contentUrl": "assets/images/neon-sign-1.png",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Світлові вивіски",
-                "description": "Фотографія світлової неонової вивіски від ArtMitin.",
-                "contentUrl": "assets/images/neon-sign-3.webp",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "LED монохромне табло",
-                "description": "Фотографія монохромного LED-табло від ArtMitin.",
-                "contentUrl": "assets/images/led-screen-1.webp",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Повноколірний вуличний екран",
-                "description": "Фотографія повноколірного вуличного LED-екрана від ArtMitin.",
-                "contentUrl": "assets/images/led-screen-2.webp",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Сітілайти",
-                "description": "Фотографія сітілайта від ArtMitin.",
-                "contentUrl": "assets/images/city-light-1.webp",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Об’ємні світлові вивіски",
-                "description": "Фотографія об’ємної світлової вивіски від ArtMitin.",
-                "contentUrl": "assets/images/volume-sign-1.webp",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Широкоформатний друк",
-                "description": "Приклад широкоформатного друку для білборда від ArtMitin.",
-                "contentUrl": "assets/images/banner-1.webp",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Оренда рекламних носіїв",
-                "description": "Фотографія рекламного носія, доступного для оренди від ArtMitin.",
-                "contentUrl": "assets/images/banner-2.webp",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Міські меблі",
-                "description": "Фотографія міських меблів з рекламними елементами від ArtMitin.",
-                "contentUrl": "assets/images/furniture-1.webp",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Світлова лаконічна реклама",
-                "description": "Фотографія світлової реклами від ArtMitin.",
-                "contentUrl": "assets/images/printing-3.webp",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Оформлення АЗС",
-                "description": "Фотографія оформлення автозаправної станції від ArtMitin.",
-                "contentUrl": "assets/images/design-1.webp",
-                "uploadDate": "2025-01-01"
-            },
-            {
-                "@type": "ImageObject",
-                "name": "Фрезерно-гравіювальні послуги",
-                "description": "Приклад фрезерно-гравіювальних робіт для реклами від ArtMitin.",
-                "contentUrl": "assets/images/design-2.webp",
-                "uploadDate": "2025-01-01"
-            }
-        ]
-    }
-    </script>
-    <script>
-        // Navbar scroll effect
-        window.addEventListener('scroll', () => {
-            const navbar = document.getElementById('navbar');
-            navbar.classList.toggle('scrolled', window.scrollY > 50);
-        });
-
-        // Burger menu toggle with auto-close on link click
-        const burger = document.querySelector('.burger');
-        const navLinks = document.querySelector('.nav-links');
-        burger.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-        });
-        navLinks.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-            });
-        });
-
-        // Gallery filter and pagination
-        const loadMoreBtn = document.getElementById("load-more");
-        const allItems = Array.from(document.querySelectorAll(".image-item"));
-        const filterButtons = document.querySelectorAll(".filter-button");
-        const itemsPerPage = 12;
-        let currentPage = 1;
-        let currentFilter = "all";
-
-        function updateVisibility() {
-            allItems.forEach(item => item.style.display = "none");
-            const filteredItems = allItems.filter(item => 
-                currentFilter === "all" || item.dataset.category === currentFilter
-            );
-            currentPage = 1;
-            showPage(filteredItems, currentPage);
-            loadMoreBtn.style.display = filteredItems.length > itemsPerPage ? "block" : "none";
-        }
-
-        function showPage(items, page) {
-            const start = (page - 1) * itemsPerPage;
-            const end = start + itemsPerPage;
-            allItems.forEach(item => item.style.display = "none");
-            items.slice(start, end).forEach(item => item.style.display = "block");
-            loadMoreBtn.style.display = end < items.length ? "block" : "none";
-        }
-
-        filterButtons.forEach(button => {
-            button.addEventListener("click", () => {
-                filterButtons.forEach(btn => btn.classList.remove("active"));
-                button.classList.add("active");
-                currentFilter = button.dataset.filter;
-                updateVisibility();
-            });
-        });
-
-        loadMoreBtn.addEventListener("click", () => {
-            const filteredItems = allItems.filter(item => 
-                currentFilter === "all" || item.dataset.category === currentFilter
-            );
-            currentPage++;
-            showPage(filteredItems, currentPage);
-        });
-
-        updateVisibility();
-
-        // Modal for image preview
-        const modal = document.getElementById('modal');
-        const modalImage = document.getElementById('modal-image');
-        const closeModal = document.querySelector('.close-modal');
-        allItems.forEach(item => {
-            item.addEventListener('click', () => {
-                const imgSrc = item.querySelector('img').src;
-                const imgAlt = item.querySelector('img').alt;
-                modalImage.src = imgSrc;
-                modalImage.alt = imgAlt;
-                modal.style.display = 'flex';
-                document.body.style.overflow = 'hidden';
-            });
-        });
-        closeModal.addEventListener('click', () => {
-            modal.style.display = 'none';
-            document.body.style.overflow = 'auto';
-        });
-        modal.addEventListener('click', (e) => {
-            if (e.target === modal) {
-                modal.style.display = 'none';
-                document.body.style.overflow = 'auto';
-            }
-        });
-
-        // Keyboard accessibility for modal
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && modal.style.display === 'flex') {
-                modal.style.display = 'none';
-                document.body.style.overflow = 'auto';
-            }
-        });
-    </script>
-</body>
-</html>
+<body class="page-gallery">
+<a class="skip" href="#main">До вмісту</a>
+<header><div class="wrap bar">
+<a class="brand" href="index.html" aria-label="ArtMitin — головна"><svg class="mark" aria-hidden="true" viewBox="0 0 57 34" fill="currentColor"><path d="M0 32 15 2h9l5 11 5-11h8l15 30H47L38 13l-5 11h-8L19 13l-9 19Z"/><path d="M16 32l4-8 4 8zm18 0 4-8 4 8z"/></svg>ArtMitin</a>
+<nav id="navigation" aria-label="Головне меню"><a href="index.html#services">Послуги</a>
+<a href="gallery.html" aria-current="page">Портфоліо</a>
+<a href="video-gallery.html">Відео</a>
+<a href="about.html">Про нас</a>
+<a href="contacts.html">Контакти</a></nav>
+<a class="phone-link" href="tel:+380674290579" aria-label="Зателефонувати +38 (067) 429-05-79"><svg class="icon phone" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.7 3H4.5A1.5 1.5 0 0 0 3 4.7c.8 8.5 7.8 15.5 16.3 16.3a1.5 1.5 0 0 0 1.7-1.5v-2.3a1.7 1.7 0 0 0-1.2-1.6l-3.3-1a1.6 1.6 0 0 0-1.7.4l-1.2 1.2a15 15 0 0 1-5.8-5.8L9 9.2a1.7 1.7 0 0 0 .4-1.7l-1-3.3A1.7 1.7 0 0 0 6.7 3Z"/></svg><span>+38 (067) 429-05-79</span></a>
+<button class="menu-toggle round" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Меню"><svg class="icon menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg><svg class="icon x" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+</div></header>
+<main id="main">
+<section class="wrap block catalogue inner" data-limit="12">
+<div class="section-head"><h1>Портфоліо<sup>83</sup></h1><a href="video-gallery.html" class="under">Дивитись відео<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+<div class="filters" role="group" aria-label="Фільтри"><button type="button" data-filter="all" aria-pressed="true">Усі</button><button type="button" data-filter="sign" aria-pressed="false">Вивіски</button><button type="button" data-filter="neon" aria-pressed="false">Неон</button><button type="button" data-filter="light" aria-pressed="false">Освітлення</button><button type="button" data-filter="facade" aria-pressed="false">Фасади</button><button type="button" data-filter="make" aria-pressed="false">Виробництво</button><button type="button" data-filter="other" aria-pressed="false">Інше</button></div>
+<div class="grid portfolio"><a class="tile" data-category="sign" href="assets/images/baner2025%20%282%29.jpg">
+<img src="assets/images/baner2025%20%282%29.jpg" loading="lazy" alt="Світлова вивіска кав’ярні Air Cup"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2824%29.jpg">
+<img src="assets/images/baner2025%20%2824%29.jpg" loading="lazy" alt="Об’ємний логотип AB Fitness на фасаді"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="neon" href="assets/images/baner2025%20%2860%29.jpg">
+<img src="assets/images/baner2025%20%2860%29.jpg" loading="lazy" alt="Неонова вивіска бару з келихом"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2821%29.jpg">
+<img src="assets/images/baner2025%20%2821%29.jpg" loading="lazy" alt="Білий логотип на зеленому панно"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2822%29.jpg">
+<img src="assets/images/baner2025%20%2822%29.jpg" loading="lazy" alt="Світлова вивіска на розі Family Market"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2835%29.jpg">
+<img src="assets/images/baner2025%20%2835%29.jpg" loading="lazy" alt="Об’ємні літери та монограма для бару"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="neon" href="assets/images/baner2025%20%2857%29.jpg">
+<img src="assets/images/baner2025%20%2857%29.jpg" loading="lazy" alt="Неоновий напис Döner із жовтим підкресленням"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="make" href="assets/images/baner2025%20%2850%29.jpg">
+<img src="assets/images/baner2025%20%2850%29.jpg" loading="lazy" alt="Виготовлення зеленої об’ємної літери"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2812%29.jpg">
+<img src="assets/images/baner2025%20%2812%29.jpg" loading="lazy" alt="Контурне освітлення даху"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="neon" href="assets/images/baner2025%20%2847%29.jpg">
+<img src="assets/images/baner2025%20%2847%29.jpg" loading="lazy" alt="Рукописна вивіска «Продукти»"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2818%29.jpg">
+<img src="assets/images/baner2025%20%2818%29.jpg" loading="lazy" alt="Світлова арка над входом у заклад"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2823%29.jpg">
+<img src="assets/images/baner2025%20%2823%29.jpg" loading="lazy" alt="Підсвічені полиці в інтер’єрі"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2816%29.jpg">
+<img src="assets/images/baner2025%20%2816%29.jpg" loading="lazy" alt="Вечірнє освітлення фасаду та колон"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2819%29.jpg">
+<img src="assets/images/baner2025%20%2819%29.jpg" loading="lazy" alt="Декоративне підсвічування стійки"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2829%29.jpg">
+<img src="assets/images/baner2025%20%2829%29.jpg" loading="lazy" alt="Вивіска бару на дерев’яному фасаді"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="neon" href="assets/images/baner2025%20%2846%29.jpg">
+<img src="assets/images/baner2025%20%2846%29.jpg" loading="lazy" alt="Двоколірний неоновий силует"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2851%29.jpg">
+<img src="assets/images/baner2025%20%2851%29.jpg" loading="lazy" alt="Фігурний логотип взуттєвого магазину"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2848%29.jpg">
+<img src="assets/images/baner2025%20%2848%29.jpg" loading="lazy" alt="Вечірнє освітлення біля басейну"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2825%29.jpg">
+<img src="assets/images/baner2025%20%2825%29.jpg" loading="lazy" alt="Логотип AB Fitness у тренажерному залі"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="facade" href="assets/images/baner2025%20%2820%29.jpg">
+<img src="assets/images/baner2025%20%2820%29.jpg" loading="lazy" alt="Кутове скління та оздоблення фасаду"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2826%29.jpg">
+<img src="assets/images/baner2025%20%2826%29.jpg" loading="lazy" alt="Кольорове підсвічування дзеркал у залі"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2833%29.jpg">
+<img src="assets/images/baner2025%20%2833%29.jpg" loading="lazy" alt="Синє освітлення літньої тераси"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2840%29.jpg">
+<img src="assets/images/baner2025%20%2840%29.jpg" loading="lazy" alt="Світловий напис «Наш Караван Маркет»"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%287%29.jpg">
+<img src="assets/images/baner2025%20%287%29.jpg" loading="lazy" alt="Вивіска Olesi & Gen над вітриною"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%281%29.jpg">
+<img src="assets/images/baner2025%20%281%29.jpg" loading="lazy" alt="Об’ємні літери над входом у торговий комплекс"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="make" href="assets/images/baner2025%20%283%29.jpg">
+<img src="assets/images/baner2025%20%283%29.jpg" loading="lazy" alt="Окремі об’ємні літери перед монтажем"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%284%29.jpg">
+<img src="assets/images/baner2025%20%284%29.jpg" loading="lazy" alt="Вхідна група магазину «Наш Караван»"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="make" href="assets/images/baner2025%20%285%29.jpg">
+<img src="assets/images/baner2025%20%285%29.jpg" loading="lazy" alt="Зворотний бік електронного табло в майстерні"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%286%29.jpg">
+<img src="assets/images/baner2025%20%286%29.jpg" loading="lazy" alt="Світловий короб Fresh Roll і підсвічені цифри"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%288%29.jpg">
+<img src="assets/images/baner2025%20%288%29.jpg" loading="lazy" alt="Вивіска Olesi & Gen з увімкненим підсвічуванням"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="facade" href="assets/images/baner2025%20%289%29.jpg">
+<img src="assets/images/baner2025%20%289%29.jpg" loading="lazy" alt="Вхід до магазину до завершення облицювання"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="facade" href="assets/images/baner2025%20%2810%29.jpg">
+<img src="assets/images/baner2025%20%2810%29.jpg" loading="lazy" alt="Монтаж облицювання вхідної групи"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="facade" href="assets/images/baner2025%20%2811%29.jpg">
+<img src="assets/images/baner2025%20%2811%29.jpg" loading="lazy" alt="Каркас фасаду біля сходів"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="facade" href="assets/images/baner2025%20%2813%29.jpg">
+<img src="assets/images/baner2025%20%2813%29.jpg" loading="lazy" alt="Фасадна реклама магазину «Наш Караван»"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="make" href="assets/images/baner2025%20%2814%29.jpg">
+<img src="assets/images/baner2025%20%2814%29.jpg" loading="lazy" alt="Виготовлення елементів вивіски в майстерні"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2815%29.jpg">
+<img src="assets/images/baner2025%20%2815%29.jpg" loading="lazy" alt="Зелене підсвічування входу"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="facade" href="assets/images/baner2025%20%2817%29.jpg">
+<img src="assets/images/baner2025%20%2817%29.jpg" loading="lazy" alt="Облицювання фасаду чорними та червоними панелями"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="make" href="assets/images/baner2025%20%2827%29.jpg">
+<img src="assets/images/baner2025%20%2827%29.jpg" loading="lazy" alt="Збирання вивіски «Наш Караван»"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2828%29.jpg">
+<img src="assets/images/baner2025%20%2828%29.jpg" loading="lazy" alt="Освітлення літнього майданчика"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2830%29.jpg">
+<img src="assets/images/baner2025%20%2830%29.jpg" loading="lazy" alt="Контурне освітлення кутового входу"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="neon" href="assets/images/baner2025%20%2831%29.jpg">
+<img src="assets/images/baner2025%20%2831%29.jpg" loading="lazy" alt="Вертикальна різнокольорова вивіска NEON"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="other" href="assets/images/baner2025%20%2832%29.jpg">
+<img src="assets/images/baner2025%20%2832%29.jpg" loading="lazy" alt="Декоративна конструкція серед квітів"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2834%29.jpg">
+<img src="assets/images/baner2025%20%2834%29.jpg" loading="lazy" alt="Тепле освітлення літньої тераси"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2836%29.jpg">
+<img src="assets/images/baner2025%20%2836%29.jpg" loading="lazy" alt="Декоративна світлова куля"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2837%29.jpg">
+<img src="assets/images/baner2025%20%2837%29.jpg" loading="lazy" alt="Підсвічування ніші в інтер’єрі"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="make" href="assets/images/baner2025%20%2838%29.jpg">
+<img src="assets/images/baner2025%20%2838%29.jpg" loading="lazy" alt="Контури літер і логотипа на робочій поверхні"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="facade" href="assets/images/baner2025%20%2839%29.jpg">
+<img src="assets/images/baner2025%20%2839%29.jpg" loading="lazy" alt="Освітлені вітрини магазину ввечері"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2841%29.jpg">
+<img src="assets/images/baner2025%20%2841%29.jpg" loading="lazy" alt="Святкова композиція зі світловими фігурами"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2842%29.jpg">
+<img src="assets/images/baner2025%20%2842%29.jpg" loading="lazy" alt="Вертикальні об’ємні літери на дерев’яній основі"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="facade" href="assets/images/baner2025%20%2843%29.jpg">
+<img src="assets/images/baner2025%20%2843%29.jpg" loading="lazy" alt="Фасад маркету взимку"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="other" href="assets/images/baner2025%20%2844%29.jpg">
+<img src="assets/images/baner2025%20%2844%29.jpg" loading="lazy" alt="Кругла стійка з підсвічуванням"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="facade" href="assets/images/baner2025%20%2845%29.jpg">
+<img src="assets/images/baner2025%20%2845%29.jpg" loading="lazy" alt="Оформлення входу та вітрин продуктового маркету"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2849%29.jpg">
+<img src="assets/images/baner2025%20%2849%29.jpg" loading="lazy" alt="Зелена вивіска D.A.K.S. market"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2852%29.jpg">
+<img src="assets/images/baner2025%20%2852%29.jpg" loading="lazy" alt="Освітлення довгого фасаду"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2853%29.jpg">
+<img src="assets/images/baner2025%20%2853%29.jpg" loading="lazy" alt="Світлова завіса на фасаді"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2854%29.jpg">
+<img src="assets/images/baner2025%20%2854%29.jpg" loading="lazy" alt="Фасад з гірляндами ввечері"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2855%29.jpg">
+<img src="assets/images/baner2025%20%2855%29.jpg" loading="lazy" alt="Підсвічування вздовж карниза"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2856%29.jpg">
+<img src="assets/images/baner2025%20%2856%29.jpg" loading="lazy" alt="Кутовий світловий короб із зображенням страви"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2858%29.jpg">
+<img src="assets/images/baner2025%20%2858%29.jpg" loading="lazy" alt="Підсвічений портал із півмісяцем"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="facade" href="assets/images/baner2025%20%2859%29.jpg">
+<img src="assets/images/baner2025%20%2859%29.jpg" loading="lazy" alt="Вхідна арка з декоративним півмісяцем"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2861%29.jpg">
+<img src="assets/images/baner2025%20%2861%29.jpg" loading="lazy" alt="Світловий напис над входом у туристичну агенцію"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2862%29.jpg">
+<img src="assets/images/baner2025%20%2862%29.jpg" loading="lazy" alt="Освітлення сходів і вхідної групи"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="neon" href="assets/images/baner2025%20%2863%29.jpg">
+<img src="assets/images/baner2025%20%2863%29.jpg" loading="lazy" alt="Світлий рукописний напис на прозорій основі"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="neon" href="assets/images/baner2025%20%2864%29.jpg">
+<img src="assets/images/baner2025%20%2864%29.jpg" loading="lazy" alt="Рукописна вивіска в майстерні"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="other" href="assets/images/baner2025%20%2865%29.jpg">
+<img src="assets/images/baner2025%20%2865%29.jpg" loading="lazy" alt="Інформаційний стенд із таблицею"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner-1.jpg">
+<img src="assets/images/baner-1.jpg" loading="lazy" alt="Світлова вивіска «Королівський смак»"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner-2.jpg">
+<img src="assets/images/baner-2.jpg" loading="lazy" alt="Перевірка підсвічування вивіски в майстерні"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner-3.jpg">
+<img src="assets/images/baner-3.jpg" loading="lazy" alt="Вивіска «Королівський смак» на зеленому фасаді"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="make" href="assets/images/baner-4.jpg">
+<img src="assets/images/baner-4.jpg" loading="lazy" alt="Складання фігурного рекламного короба"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/baner-5.jpg">
+<img src="assets/images/baner-5.jpg" loading="lazy" alt="Фасадна вивіска стоматології"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="make" href="assets/images/printing-1.webp">
+<img src="assets/images/printing-1.webp" loading="lazy" alt="Вакуумне формування пластику"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="neon" href="assets/images/neon-sign-1.webp">
+<img src="assets/images/neon-sign-1.webp" loading="lazy" alt="Приклад неонової вивіски для кав’ярні"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/neon-sign-3.webp">
+<img src="assets/images/neon-sign-3.webp" loading="lazy" alt="Приклад світлової вивіски для офісу"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="other" href="assets/images/led-screen-1.webp">
+<img src="assets/images/led-screen-1.webp" loading="lazy" alt="Приклад монохромного LED-табло"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="other" href="assets/images/led-screen-2.webp">
+<img src="assets/images/led-screen-2.webp" loading="lazy" alt="Приклад повноколірного LED-екрана"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="other" href="assets/images/city-light-1.webp">
+<img src="assets/images/city-light-1.webp" loading="lazy" alt="Приклад міського сітілайта"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/volume-sign-1.webp">
+<img src="assets/images/volume-sign-1.webp" loading="lazy" alt="Приклад об’ємних літер з підсвічуванням"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="other" href="assets/images/banner-1.webp">
+<img src="assets/images/banner-1.webp" loading="lazy" alt="Приклад банера для широкоформатного друку"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="other" href="assets/images/banner-2.webp">
+<img src="assets/images/banner-2.webp" loading="lazy" alt="Приклад рекламного носія в оренду"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="other" href="assets/images/furniture-1.webp">
+<img src="assets/images/furniture-1.webp" loading="lazy" alt="Приклад лавки з вуличним освітленням"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="sign" href="assets/images/printing-3.webp">
+<img src="assets/images/printing-3.webp" loading="lazy" alt="Приклад компактного світлового короба"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="facade" href="assets/images/design-1.webp">
+<img src="assets/images/design-1.webp" loading="lazy" alt="Приклад фірмового оформлення АЗС"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+<a class="tile" data-category="make" href="assets/images/design-2.webp">
+<img src="assets/images/design-2.webp" loading="lazy" alt="Фрезерування листового матеріалу"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a></div>
+<div class="load"><button type="button" class="btn more"><svg class="icon plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg> Показати ще фото</button><span role="status"></span></div></section>
+<section class="callout" id="contacts"><div class="wrap">
+<div><h2>Обговоримо проєкт?</h2><p>Надішліть фото місця та приблизні розміри. Підкажемо, з чого почати.</p></div>
+<a href="contacts.html" class="btn ink">Зв’язатися з нами<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></section>
+</main>
+<footer><div class="wrap">
+<div class="foot-row"><a class="brand" href="index.html" aria-label="ArtMitin — головна"><svg class="mark" aria-hidden="true" viewBox="0 0 57 34" fill="currentColor"><path d="M0 32 15 2h9l5 11 5-11h8l15 30H47L38 13l-5 11h-8L19 13l-9 19Z"/><path d="M16 32l4-8 4 8zm18 0 4-8 4 8z"/></svg>ArtMitin</a><nav aria-label="Навігація внизу сторінки"><a href="index.html#services">Послуги</a>
+<a href="gallery.html" aria-current="page">Портфоліо</a>
+<a href="video-gallery.html">Відео</a>
+<a href="about.html">Про нас</a>
+<a href="contacts.html">Контакти</a></nav><a class="number" href="tel:+380674290579">+38 (067) 429-05-79</a></div>
+<div class="fine"><span>© <span class="year">2026</span> ArtMitin</span><a href="viber://chat?number=%2B380674290579">Viber</a><a href="https://www.instagram.com/backlight949/" target="_blank" rel="noopener noreferrer">Instagram <svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+</div></footer>
+<dialog class="viewer" aria-label="Перегляд фото">
+<div class="stage"><button class="round close" aria-label="Закрити" type="button" autofocus><svg class="icon x" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><img class="big" alt=""><div class="switch"><button class="round prev" type="button" aria-label="Попереднє фото"><svg class="icon back" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7"/></svg></button><button class="round next" type="button" aria-label="Наступне фото"><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></div></div>
+<div class="caption" aria-live="polite"><b></b><span></span></div>
+<div class="detail" hidden><p></p><small></small><a href="contacts.html" class="btn primary">Обговорити проєкт<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></dialog>
+</body></html>
