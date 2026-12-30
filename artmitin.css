@@ -305,6 +305,21 @@ dialog .round{background:#181818ad;color:white;pointer-events:auto}
  .talk .methods a .icon:first-child{display:none}
  .methods b{font-size:18px}
 }
+/* Keep the complete ArtMitin wordmark visible, including when returning to slide one. */
+.photo[data-slide="0"] img{object-position:74% 50%}
+@media(min-width:701px){
+ .photo[data-slide="0"]{height:min(100%,43vw);margin-block:auto;mask-image:linear-gradient(transparent,#000 17%,#000 77%,transparent)}
+ .photo[data-slide="0"]::after{background:linear-gradient(90deg,#101010,#101010d9 10%,#1010101a 24%,transparent 35%),linear-gradient(0deg,#101010cf,transparent 28%)}
+}
+@media(min-width:701px) and (max-width:900px){
+ .photo[data-slide="0"]{width:56%;height:37.33vw;bottom:12%}
+}
+@media(min-width:1761px){
+ .photo[data-slide="0"]{mask-image:linear-gradient(90deg,#000 94%,transparent)}
+}
+@media(max-width:700px){
+ .photo[data-slide="0"]{max-height:84vw}
+}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 
 
