@@ -1,905 +1,153 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ArtMitin | Зовнішня реклама нового покоління</title>
-    <meta name="description" content="ArtMitin – професійне виготовлення та розміщення зовнішньої реклами: білборди, вивіски, LED-екрани, сітілайти. Створюємо яскраві рішення для вашого бізнесу.">
-    <meta name="keywords" content="зовнішня реклама, білборди, вивіски, LED-екрани, неонові вивіски, дизайн реклами, ArtMitin">
-    <meta name="author" content="ArtMitin">
-    <meta name="robots" content="index, follow">
-    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
-    <link rel="icon" type="image/png" href="assets/images/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
-    <link rel="shortcut icon" href="assets/images/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
-    <meta name="apple-mobile-web-app-title" content="ArtMitin" />
-    <link rel="manifest" href="assets/images/site.webmanifest" />
-    <meta name="theme-color" content="#FF6200">
-    <meta property="og:title" content="ArtMitin - Зовнішня реклама, виготовлення і розміщення зовнішньої реклами ">
-    <meta property="og:description" content="Білборди, вивіски, LED-екрани, ⚡ об’ємні літери, лайтбокси за кращою ціною ☎️ +38 (067) 429-05-79">
-    <meta property="og:image" content="https://artmitin.site/Artmitin-site-Yaskrava-zovnishnia-reklama-dlia-vashoho-biznesu.webp">
-    <meta property="og:url" content="https://artmitin.site">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="uk_UA">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="ArtMitin - Зовнішня реклама, виготовлення і розміщення">
-    <meta name="twitter:description" content="Яскраві рішення для вашої реклами: білборди, вивіски, LED-екрани, сітілати, фасади, оформлення АЗС, власне виробництво.">
-    <meta name="twitter:image" content="https://artmitin.site/Artmitin-site-Yaskrava-zovnishnia-reklama-dlia-vashoho-biznesu.webp">
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            color: #1A1A1A;
-            background-color: #F8F8F8;
-            line-height: 1.6;
-            scroll-behavior: smooth;
-        }
-
-        /* Navigation */
-        nav {
-            position: sticky;
-            top: 0;
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(10px);
-            padding: 15px 20px;
-            z-index: 1000;
-            transition: background 0.3s;
-        }
-
-        nav.scrolled {
-            background: #FFFFFF;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-        }
-
-        .nav-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            display: flex;
-            align-items: center;
-            text-decoration: none;
-            color: #FF6200;
-            font-family: 'Poppins', sans-serif;
-            font-size: 1.5rem;
-            font-weight: 700;
-        }
-
-        .logo img {
-            width: 40px;
-            margin-right: 10px;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 20px;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: #1A1A1A;
-            font-weight: 600;
-            transition: color 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: #FF6200;
-        }
-
-        .burger {
-            display: none;
-            font-size: 2rem;
-            background: none;
-            border: none;
-            cursor: pointer;
-            color: #1A1A1A;
-            font-weight: 900;
-            text-shadow: 0 0 2px rgba(0, 0, 0, 0.3);
-        }
-
-        /* Hero Section */
-        .hero {
-            height: 90vh;
-            background-image: url('assets/images/hero-bg.webp');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: #FFFFFF;
-        }
-
-        .hero-content h1 {
-            font-family: 'Poppins', sans-serif;
-            font-size: 3.5rem;
-            margin-bottom: 20px;
-        }
-
-        .hero-content p {
-            font-size: 1.2rem;
-            margin: 0 auto 30px;
-            max-width: 600px;
-            text-align: center;
-        }
-
-        @keyframes pulse-glow {
-            0% {
-                transform: scale(1);
-                box-shadow:
-                    0 0 15px #ff4500,
-                    0 0 30px #ff4500,
-                    0 0 45px #1e90ff,
-                    0 0 60px #1e90ff;
-            }
-            50% {
-                transform: scale(1.07);
-                box-shadow:
-                    0 0 25px #ff4500,
-                    0 0 45px #ff4500,
-                    0 0 65px #1e90ff,
-                    0 0 80px #1e90ff;
-            }
-            100% {
-                transform: scale(1);
-                box-shadow:
-                    0 0 15px #ff4500,
-                    0 0 30px #ff4500,
-                    0 0 45px #1e90ff,
-                    0 0 60px #1e90ff;
-            }
-        }
-
-        .cta-button {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            padding: 0;
-            display: inline-flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.2rem;
-            font-weight: bold;
-            color: #ffffff;
-            background: transparent;
-            border: 3px solid #ff4500;
-            text-decoration: none;
-            text-shadow: 0 0 10px #1e90ff, 0 0 15px #ff4500;
-            text-align: center;
-            line-height: 1.2;
-            animation: pulse-glow 2s infinite ease-in-out;
-        }
-
-        .cta-button:hover {
-            border-color: #1e90ff;
-            color: #ffe;
-            animation-duration: 1.2s;
-        }
-
-        @media (max-width: 480px) {
-            .cta-button {
-                width: 160px;
-                height: 160px;
-                font-size: 1rem;
-            }
-        }
-
-        .cta-button:hover {
-            border-color: #1e90ff;
-            color: #ffe;
-            transform: scale(1.05);
-            animation-duration: 1s;
-        }
-
-        @media (max-width: 480px) {
-            .cta-button {
-                width: 160px;
-                height: 160px;
-                font-size: 1rem;
-            }
-        }
-
-        .cta-button:hover {
-            color: #ffffff;
-            box-shadow: 0 0 20px #00ddeb, 0 0 40px #00ddeb, 0 0 60px #00ddeb;
-            text-shadow: 0 0 5px #ffffff, 0 0 10px #ffffff;
-        }
-
-        /* Sections */
-        .section {
-            display: none;
-        }
-
-        .section.active {
-            display: block;
-        }
-
-        /* Services Section */
-        .services {
-            max-width: 1200px;
-            margin: 60px auto;
-            padding: 0 20px;
-        }
-
-        .services h2 {
-            font-family: 'Poppins', sans-serif;
-            font-size: 2.5rem;
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 20px;
-        }
-
-        .service-card {
-            background: #FFFFFF;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s, box-shadow 0.3s;
-            cursor: pointer;
-            opacity: 0;
-            transform: translateY(20px);
-            animation: fadeIn 0.5s forwards;
-        }
-
-        .service-card:nth-child(2) { animation-delay: 0.1s; }
-        .service-card:nth-child(3) { animation-delay: 0.2s; }
-        .service-card:nth-child(4) { animation-delay: 0.3s; }
-        .service-card:nth-child(5) { animation-delay: 0.4s; }
-        .service-card:nth-child(6) { animation-delay: 0.5s; }
-        .service-card:nth-child(7) { animation-delay: 0.6s; }
-        .service-card:nth-child(8) { animation-delay: 0.7s; }
-        .service-card:nth-child(9) { animation-delay: 0.8s; }
-        .service-card:nth-child(10) { animation-delay: 0.9s; }
-        .service-card:nth-child(11) { animation-delay: 1s; }
-        .service-card:nth-child(12) { animation-delay: 1.1s; }
-        .service-card:nth-child(13) { animation-delay: 1.2s; }
-        .service-card:nth-child(14) { animation-delay: 1.3s; }
-
-        @keyframes fadeIn {
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .service-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-        }
-
-        .service-card img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-        }
-
-        .service-card-content {
-            padding: 20px;
-        }
-
-        .service-card h3 {
-            font-family: 'Poppins', sans-serif;
-            font-size: 1.5rem;
-            margin-bottom: 10px;
-        }
-
-        .service-card p {
-            color: #666;
-            font-size: 0.9rem;
-            margin-bottom: 10px;
-        }
-
-        .details-button {
-            display: inline-block;
-            background: #FF6200;
-            color: #FFFFFF;
-            padding: 10px 20px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: background 0.3s;
-        }
-
-        .details-button:hover {
-            background: #E05500;
-        }
-
-        /* Modal */
-        .modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.8);
-            z-index: 2000;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .modal-content {
-            background: #FFFFFF;
-            padding: 30px;
-            border-radius: 12px;
-            max-width: 800px;
-            max-height: 90vh;
-            overflow-y: auto;
-            position: relative;
-            text-align: center;
-            animation: slideIn 0.3s ease;
-        }
-
-        @keyframes slideIn {
-            from { transform: translateY(-50px); opacity: 0; }
-            to { transform: translateY(0); opacity: 1; }
-        }
-
-        .close-modal-x {
-            position: absolute;
-            top: 15px;
-            right: 15px;
-            background: #FF6200;
-            color: #FFFFFF;
-            border: none;
-            border-radius: 50%;
-            width: 30px;
-            height: 30px;
-            font-size: 18px;
-            cursor: pointer;
-            line-height: 30px;
-        }
-
-        .close-modal-x:hover {
-            background: #E05500;
-        }
-
-        .gallery {
-            position: relative;
-            margin-bottom: 20px;
-        }
-
-        .gallery img {
-            width: 100%;
-            max-height: 400px;
-            object-fit: contain;
-            border-radius: 8px;
-            display: none;
-        }
-
-        .gallery img.active {
-            display: block;
-        }
-
-        .nav-arrow {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: rgba(0, 0, 0, 0.5);
-            color: #FFFFFF;
-            border: none;
-            padding: 10px;
-            cursor: pointer;
-            font-size: 20px;
-            border-radius: 50%;
-        }
-
-        .nav-arrow.left { left: 10px; }
-        .nav-arrow.right { right: 10px; }
-        .nav-arrow:hover { background: rgba(0, 0, 0, 0.8); }
-
-        /* Footer */
-        footer {
-            background: #1A1A1A;
-            color: #FFFFFF;
-            padding: 40px 20px;
-            text-align: center;
-        }
-
-        .footer-content {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .footer-links {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            margin-bottom: 20px;
-        }
-
-        .footer-links a {
-            color: #FFFFFF;
-            text-decoration: none;
-            font-weight: 600;
-            transition: color 0.3s;
-        }
-
-        .footer-links a:hover {
-            color: #FF6200;
-        }
-
-        .social-links {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-        }
-
-        .social-links a {
-            color: #FFFFFF;
-            font-size: 1.5rem;
-            transition: color 0.3s;
-        }
-
-        .social-links a:hover {
-            color: #FF6200;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            .hero-content h1 {
-                font-size: 2.5rem;
-            }
-
-            .hero-content p {
-                font-size: 1rem;
-            }
-
-            .nav-links {
-                gap: 10px;
-            }
-
-            .nav-links a {
-                font-size: 0.9rem;
-            }
-
-            .services h2 {
-                font-size: 2rem;
-            }
-
-            .service-card img {
-                height: 150px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .hero-content h1 {
-                font-size: 2rem;
-            }
-
-            .nav-content {
-                flex-direction: row;
-                justify-content: space-between;
-                align-items: center;
-            }
-
-            .logo {
-                order: 1;
-            }
-
-            .burger {
-                display: block;
-                order: 2;
-            }
-
-            .nav-links {
-                display: none;
-                flex-direction: column;
-                width: 100%;
-                text-align: center;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                background: #FFFFFF;
-                padding: 20px 0;
-                box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-                font-size: 1.2rem;
-            }
-
-            .nav-links.active {
-                display: flex;
-            }
-
-            .nav-links a {
-                padding: 15px 0;
-                font-size: 1.2rem;
-            }
-
-            .modal-content {
-                padding: 20px;
-                width: 90%;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Зовнішня реклама, вивіски та LED-екрани — ArtMitin</title>
+<meta name="description" content="ArtMitin виготовляє та монтує об’ємні літери, світлові вивіски, LED-екрани й рекламні конструкції. Перегляньте роботи та обговоріть вартість проєкту.">
+<meta name="theme-color" content="#101010">
+<link rel="canonical" href="https://artmitin.site/">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="assets/images/favicon.ico?v=am2">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png?v=am2">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png?v=am2">
+<link rel="icon" type="image/svg+xml" sizes="any" href="assets/images/favicon.svg?v=am2">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png?v=am2">
+<link rel="manifest" href="assets/images/site.webmanifest?v=am2">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ArtMitin">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Зовнішня реклама, вивіски та LED-екрани — ArtMitin">
+<meta property="og:description" content="ArtMitin виготовляє та монтує об’ємні літери, світлові вивіски, LED-екрани й рекламні конструкції. Перегляньте роботи та обговоріть вартість проєкту.">
+<meta property="og:url" content="https://artmitin.site/">
+<meta property="og:image" content="https://artmitin.site/assets/images/artmitin-sign.webp">
+<meta property="og:image:width" content="1536">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="Об’ємна вивіска ArtMitin з помаранчевим і білим підсвічуванням">
+<meta name="twitter:image:alt" content="Візуалізація світлової вивіски ArtMitin">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://artmitin.site/assets/images/artmitin-sign.webp">
+<link rel="stylesheet" href="artmitin.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ArtMitin","telephone":"+380674290579","url":"https://artmitin.site/","sameAs":["https://www.instagram.com/backlight949/"],"image":"https://artmitin.site/assets/images/artmitin-sign.webp"}</script>
+<script defer src="artmitin.js"></script>
 </head>
-<body>
-    <nav id="navbar">
-        <div class="nav-content">
-            <a href="#" class="logo">
-                <img src="assets/images/favicon-48x48.webp" alt="Логотип ArtMitin">
-                ArtMitin
-            </a>
-            <button class="burger" aria-label="Відкрити меню">☰</button>
-            <div class="nav-links">
-                <a href="#services" data-section="services">Послуги</a>
-                <a href="about.html">Про нас</a>
-                <a href="gallery.html">Фото</a>
-                <a href="video-gallery.html">Відео</a>
-                <a href="contacts.html">Контакти</a>
-            </div>
-        </div>
-    </nav>
-
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Яскрава реклама для вашого бізнесу</h1>
-            <p>ArtMitin створює незабутні білборди, вивіски та LED-екрани, які привертають увагу та підвищують впізнаваність бренду.</p>
-            <a href="tel:+380674290579" class="cta-button">
-                <span>📞</span>
-                <span>Замовити</span>
-                <span>зараз</span>
-            </a>
-        </div>
-    </section>
-
-    <section class="services section active" id="services">
-        <h2>Наші послуги</h2>
-        <div class="services-grid">
-            <div class="service-card" data-type="neon-sign" data-images='["assets/images/neon-sign-1.webp", "assets/images/neon-sign-2.webp"]' data-description="Неонові вивіски з комбінованим підсвічуванням для яркого ефекту.">
-                <img src="assets/images/neon-sign-1.webp" alt="Комбіновані вивіски" loading="lazy">
-                <div class="service-card-content">
-                    <h3>Комбіновані вивіски</h3>
-                    <p>💡 Яскраве неонове підсвічування</p>
-                    <p>🎯 Для магазинів та кафе</p>
-                    <p>🛠 Акрил, неон</p>
-                    <a href="#details-1" class="details-button">Детальніше</a>
-                </div>
-            </div>
-
-            <div class="service-card" data-type="neon-sign" data-images='["assets/images/neon-sign-3.webp", "assets/images/neon-sign-4.webp"]' data-description="Світлові вивіски для створення унікального стилю.">
-                <img src="assets/images/neon-sign-3.webp" alt="Світлові вивіски" loading="lazy">
-                <div class="service-card-content">
-                    <h3>Світлові вивіски</h3>
-                    <p>💡 Рівномірне світло</p>
-                    <p>🎯 Для салонів та офісів</p>
-                    <p>🛠 Акрил, LED</p>
-                    <a href="#details-2" class="details-button">Детальніше</a>
-                </div>
-            </div>
-
-            <div class="service-card" data-type="led-screen" data-images='["assets/images/led-screen-1.webp"]' data-description="Монохромні LED табло для чіткої інформації.">
-                <img src="assets/images/led-screen-1.webp" alt="LED монохромне табло" loading="lazy">
-                <div class="service-card-content">
-                    <h3>LED монохромне табло</h3>
-                    <p>💡 Чіткий текст</p>
-                    <p>🎯 Для інформ. повідомлень</p>
-                    <p>🛠 LED модулі</p>
-                    <a href="#details-3" class="details-button">Детальніше</a>
-                </div>
-            </div>
-
-            <div class="service-card" data-type="led-screen" data-images='["assets/images/led-screen-2.webp"]' data-description="Повноколірний екран для яскравої реклами.">
-                <img src="assets/images/led-screen-2.webp" alt="Повноколірний вуличний екран" loading="lazy">
-                <div class="service-card-content">
-                    <h3>Повноколірний вуличний екран</h3>
-                    <p>💡 Яскраві кольори</p>
-                    <p>🎯 Для вуличної реклами</p>
-                    <p>🛠 LED модулі</p>
-                    <a href="#details-4" class="details-button">Детальніше</a>
-                </div>
-            </div>
-
-            <div class="service-card" data-type="city-light" data-images='["assets/images/city-light-1.webp"]' data-description="Компактні сітілайти для міського транспорту.">
-                <img src="assets/images/city-light-1.webp" alt="Сітілайти" loading="lazy">
-                <div class="service-card-content">
-                    <h3>Сітілайти</h3>
-                    <p>💡 Компактний формат</p>
-                    <p>🎯 Для міста і транспорту</p>
-                    <p>🛠 Алюміній, скло</p>
-                    <a href="#details-5" class="details-button">Детальніше</a>
-                </div>
-            </div>
-
-            <div class="service-card" data-type="volume-sign" data-images='["assets/images/volume-sign-1.webp"]' data-description="Об’ємні світлові вивіски для привернення уваги.">
-                <img src="assets/images/volume-sign-1.webp" alt="Об’ємні світлові вивіски" loading="lazy">
-                <div class="service-card-content">
-                    <h3>Об’ємні світлові вивіски</h3>
-                    <p>💡 3D ефект</p>
-                    <p>🎯 Для торгових центрів</p>
-                    <p>🛠 Акрил, LED</p>
-                    <a href="#details-6" class="details-button">Детальніше</a>
-                </div>
-            </div>
-
-            <div class="service-card" data-type="design" data-images='["assets/images/printing-1.webp"]' data-description="Вакуумна формовка для створення пластикових виробів.">
-                <img src="assets/images/printing-1.webp" alt="Вакуумна формовка" loading="lazy">
-                <div class="service-card-content">
-                    <h3>Вакуумна формовка</h3>
-                    <p>💡 Точне формування</p>
-                    <p>🎯 Для об’ємних елементів</p>
-                    <p>🛠 Пластик</p>
-                    <a href="#details-10" class="details-button">Детальніше</a>
-                </div>
-            </div>
-
-            <div class="service-card" data-type="design" data-images='["assets/images/design-2.webp"]' data-description="Фрезерно-гравіювальні послуги для унікальних елементів.">
-                <img src="assets/images/design-2.webp" alt="Фрезерно-гравіювальні послуги" loading="lazy">
-                <div class="service-card-content">
-                    <h3>Фрезерно-гравіювальні послуги</h3>
-                    <p>💡 Висока точність</p>
-                    <p>🎯 Для декоративних елементів</p>
-                    <p>🛠 Алюміній</p>
-                    <a href="#details-14" class="details-button">Детальніше</a>
-                </div>
-            </div>
-
-            <div class="service-card" data-type="furniture" data-images='["assets/images/furniture-1.webp"]' data-description="Міські меблі з рекламними вивісками.">
-                <img src="assets/images/furniture-1.webp" alt="Міські меблі" loading="lazy">
-                <div class="service-card-content">
-                    <h3>Міські меблі</h3>
-                    <p>💡 Функціональний дизайн</p>
-                    <p>🎯 Для громадських місць</p>
-                    <p>🛠 Алюміній, LED</p>
-                    <a href="#details-9" class="details-button">Детальніше</a>
-                </div>
-            </div>
-
-            <div class="service-card" data-type="printing" data-images='["assets/images/printing-3.webp"]' data-description="Світлова лаконічна реклама для привернення уваги.">
-                <img src="assets/images/printing-3.webp" alt="Світлова лаконічна реклама" loading="lazy">
-                <div class="service-card-content">
-                    <h3>Світлова лаконічна реклама</h3>
-                    <p>💡 Енергоефективність</p>
-                    <p>🎯 Для невеликих вивісок</p>
-                    <p>🛠 Акрил, LED</p>
-                    <a href="#details-12" class="details-button">Детальніше</a>
-                </div>
-            </div>
-
-            <div class="service-card" data-type="design" data-images='["assets/images/design-1.webp"]' data-description="Оформлення АЗС для створення єдиного стилю.">
-                <img src="assets/images/design-1.webp" alt="Оформлення АЗС" loading="lazy">
-                <div class="service-card-content">
-                    <h3>Оформлення АЗС</h3>
-                    <p>💡 Єдиний стиль</p>
-                    <p>🎯 Для брендування АЗС</p>
-                    <p>🛠 Алюміній, LED</p>
-                    <a href="#details-13" class="details-button">Детальніше</a>
-                </div>
-            </div>
-
-            <div class="service-card" data-type="banner" data-images='["assets/images/banner-1.webp"]' data-description="Широкоформатний друк для банерів та реклами.">
-                <img src="assets/images/banner-1.webp" alt="Широкоформатний друк" loading="lazy">
-                <div class="service-card-content">
-                    <h3>Широкоформатний друк</h3>
-                    <p>💡 Висока якість друку</p>
-                    <p>🎯 Для зовнішньої реклами</p>
-                    <p>🛠 ПВХ</p>
-                    <a href="#details-7" class="details-button">Детальніше</a>
-                </div>
-            </div>
-
-            <div class="service-card" data-type="banner" data-images='["assets/images/banner-2.webp"]' data-description="Оренда рекламних носіїв для розміщення реклами.">
-                <img src="assets/images/banner-2.webp" alt="Оренда рекламних носіїв" loading="lazy">
-                <div class="service-card-content">
-                    <h3>Оренда рекламних носіїв</h3>
-                    <p>💡 Гнучкі терміни</p>
-                    <p>🎯 Для тимчасових кампаній</p>
-                    <p>🛠 Вініл</p>
-                    <a href="#details-8" class="details-button">Детальніше</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="about section" id="about">
-        <div class="services">
-            <h2>Про ArtMitin</h2>
-            <div style="max-width: 800px; margin: 0 auto;">
-                <p>ArtMitin – це команда професіоналів, які створюють яскраві та ефективні рекламні рішення. Ми пропонуємо повний спектр послуг:</p>
-                <ul style="list-style: none; padding: 0;">
-                    <li>🛠 Виготовлення та встановлення білбордів, вивісок, банерів, LED-екранів, оформлення АЗС</li>
-                    <li>🎨 Розробка унікального дизайну</li>
-                    <li>📍 Розміщення реклами у вигідних локаціях</li>
-                    <li>⚙️ Монтаж та технічне облуговування</li>
-                    <li>📈 Консультації з маркетингу</li>
-                </ul>
-                <p>Довірте нам ваш бренд, і ми зробимо його помітним!</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="contacts section" id="contacts">
-        <div class="services">
-            <h2>Зв’яжіться з нами</h2>
-            <div style="max-width: 600px; margin: 0 auto;">
-                <p>📞 <a href="tel:+380674290579">+38 (067) 429-05-79</a></p>
-                <p>📱 Viber: +38 (067) 429-05-79</p>
-                <p>🌐 <a href="https://www.instagram.com/backlight949?utm_source=qr&igsh=bTNneDh3MG9zZXlq" target="_blank">Instagram</a></p>
-                <p>Маєте запитання? Ми завжди готові допомогти!</p>
-            </div>
-        </div>
-    </section>
-
-    <div class="modal" id="detailsModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-        <div class="modal-content">
-            <button class="close-modal-x" onclick="closeModal()" aria-label="Закрити">✖</button>
-            <h3 id="modalTitle"></h3>
-            <div class="gallery" id="modalImages">
-                <button class="nav-arrow left" onclick="prevImage()" aria-label="Попереднє зображення">◀</button>
-                <button class="nav-arrow right" onclick="nextImage()" aria-label="Наступне зображення">▶</button>
-            </div>
-            <p id="modalDescription"></p>
-            <p><strong>📞 Зв'яжіться для замовлення</strong></p>
-            <a href="tel:+380674290579" class="details-button">+38 (067) 429-05-79</a>
-        </div>
-    </div>
-
-    <footer>
-        <div class="footer-content">
-            <div class="footer-links">
-                <a href="#services" data-section="services">Послуги</a>
-                <a href="about.html">Про нас</a>
-                <a href="gallery.html">Фото</a>
-                <a href="video-gallery.html">Відео</a>
-                <a href="contacts.html">Контакти</a>
-            </div>
-            <div class="social-links">
-                <a href="https://www.instagram.com/backlight949?utm_source=qr&igsh=bTNneDh3MG9zZXlq" target="_blank" aria-label="Instagram">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.326 3.608 1.301.975.975 1.24 2.242 1.301 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.326 2.633-1.301 3.608-.975.975-2.242 1.24-3.608 1.301-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.326-3.608-1.301-.975-.975-1.24-2.242-1.301-3.608-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.062-1.366.326-2.633 1.301-3.608.975-.975 2.242-1.24 3.608-1.301 1.266-.058 1.646-.07 4.85-.07m0-2.163c-3.259 0-3.667.014-4.947.072-1.453.066-2.877.404-3.943 1.47C2.043 2.609 1.705 4.033 1.639 5.486c-.058 1.28-.072 1.688-.072 4.947s.014 3.667.072 4.947c.066 1.453.404 2.877 1.47 3.943 1.066 1.066 2.49 1.404 3.943 1.47 1.28.058 1.688.072 4.947.072s3.667-.014 4.947-.072c1.453-.066 2.877-.404 3.943-1.47 1.066-1.066 1.404-2.49 1.47-3.943.058-1.28.072-1.688.072-4.947s-.014-3.667-.072-4.947c-.066-1.453-.404-2.877-1.47-3.943-1.066-1.066-2.49-1.404-3.943-1.47-1.28-.058-1.688-.072-4.947-.072zm0 5.838c-3.314 0-6 2.686-6 6s2.686 6 6 6 6-2.686 6-6-2.686-6-6-6zm0 10c-2.209 0-4-1.791-4-4s1.791-4 4-4 4 1.791 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.441s.645 1.441 1.441 1.441 1.441-.645 1.441-1.441-.645-1.441-1.441-1.441z"/>
-                    </svg>
-                </a>
-            </div>
-            <p>© 2025 ArtMitin. Всі права захищено.</p>
-        </div>
-    </footer>
-
-    <script>
-        let currentImageIndex = 0;
-
-        function showSection(sectionId) {
-            document.querySelectorAll('.section').forEach(section => {
-                section.classList.toggle('active', section.id === sectionId);
-            });
-            window.scrollTo({ top: document.getElementById(sectionId).offsetTop - 80, behavior: 'smooth' });
-        }
-
-        function showDetails(title, images, description) {
-            const modal = document.getElementById('detailsModal');
-            const modalTitle = document.getElementById('modalTitle');
-            const modalDescription = document.getElementById('modalDescription');
-            const imagesContainer = document.getElementById('modalImages');
-
-            modalTitle.innerText = title;
-            modalDescription.innerText = description;
-            imagesContainer.innerHTML = '<button class="nav-arrow left" onclick="prevImage()" aria-label="Попереднє зображення">◀</button><button class="nav-arrow right" onclick="nextImage()" aria-label="Наступне зображення">▶</button>';
-
-            images.forEach((src, index) => {
-                if (src) {
-                    const img = document.createElement('img');
-                    img.src = src;
-                    img.alt = `Фото реклами ${title} - зображення ${index + 1}`;
-                    img.className = index === 0 ? 'active' : '';
-                    img.loading = 'lazy';
-                    img.onerror = () => {
-                        img.src = 'assets/images/fallback.webp';
-                    };
-                    imagesContainer.appendChild(img);
-                }
-            });
-
-            currentImageIndex = 0;
-            updateArrows(images.length);
-            modal.style.display = 'flex';
-            modal.querySelector('.modal-content').focus();
-
-            modal.onclick = (event) => {
-                if (event.target === modal) closeModal();
-            };
-        }
-
-        function closeModal() {
-            const modal = document.getElementById('detailsModal');
-            modal.style.display = 'none';
-            document.getElementById('modalImages').innerHTML = '';
-            document.getElementById('modalTitle').innerText = '';
-            document.getElementById('modalDescription').innerText = '';
-        }
-
-        function switchImage(index) {
-            const images = document.querySelectorAll('#modalImages img');
-            images.forEach(img => img.classList.remove('active'));
-            images[index].classList.add('active');
-            currentImageIndex = index;
-            updateArrows(images.length);
-        }
-
-        function prevImage() {
-            if (currentImageIndex > 0) switchImage(currentImageIndex - 1);
-        }
-
-        function nextImage() {
-            const images = document.querySelectorAll('#modalImages img');
-            if (currentImageIndex < images.length - 1) switchImage(currentImageIndex + 1);
-        }
-
-        function updateArrows(totalImages) {
-            const leftArrow = document.querySelector('.nav-arrow.left');
-            const rightArrow = document.querySelector('.nav-arrow.right');
-            leftArrow.style.display = currentImageIndex === 0 ? 'none' : 'block';
-            rightArrow.style.display = currentImageIndex === totalImages - 1 ? 'none' : 'block';
-        }
-
-        // Navbar scroll effect
-        window.addEventListener('scroll', () => {
-            const navbar = document.getElementById('navbar');
-            navbar.classList.toggle('scrolled', window.scrollY > 50);
-        });
-
-        // Intersection Observer for animations
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
-            });
-        }, { threshold: 0.1 });
-
-        document.querySelectorAll('.service-card').forEach(card => observer.observe(card));
-
-        // Navigation and service card click handling
-        document.querySelector('nav').addEventListener('click', (e) => {
-            const link = e.target.closest('a[data-section]');
-            if (link) {
-                e.preventDefault();
-                showSection(link.dataset.section);
-                document.querySelector('.nav-links').classList.remove('active');
-            }
-            if (e.target.classList.contains('burger')) {
-                document.querySelector('.nav-links').classList.toggle('active');
-            }
-        });
-
-        document.querySelector('footer').addEventListener('click', (e) => {
-            const link = e.target.closest('a[data-section]');
-            if (link) {
-                e.preventDefault();
-                showSection(link.dataset.section);
-            }
-        });
-
-        document.querySelector('.services-grid').addEventListener('click', (e) => {
-            const card = e.target.closest('.service-card');
-            if (card) {
-                const title = card.querySelector('h3').innerText;
-                const images = JSON.parse(card.dataset.images || '[]');
-                const description = card.dataset.description;
-                showDetails(title, images, description);
-            }
-        });
-
-        // Close modal with Esc key
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') closeModal();
-        });
-    </script>
-</body>
-</html>
+<body class="page-index">
+<a class="skip" href="#main">До вмісту</a>
+<header><div class="wrap bar">
+<a class="brand" href="index.html" aria-label="ArtMitin — головна"><svg class="mark" aria-hidden="true" viewBox="0 0 57 34" fill="currentColor"><path d="M0 32 15 2h9l5 11 5-11h8l15 30H47L38 13l-5 11h-8L19 13l-9 19Z"/><path d="M16 32l4-8 4 8zm18 0 4-8 4 8z"/></svg>ArtMitin</a>
+<nav id="navigation" aria-label="Головне меню"><a href="#services">Послуги</a>
+<a href="gallery.html">Портфоліо</a>
+<a href="video-gallery.html">Відео</a>
+<a href="about.html">Про нас</a>
+<a href="contacts.html">Контакти</a></nav>
+<a class="phone-link" href="tel:+380674290579" aria-label="Зателефонувати +38 (067) 429-05-79"><svg class="icon phone" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.7 3H4.5A1.5 1.5 0 0 0 3 4.7c.8 8.5 7.8 15.5 16.3 16.3a1.5 1.5 0 0 0 1.7-1.5v-2.3a1.7 1.7 0 0 0-1.2-1.6l-3.3-1a1.6 1.6 0 0 0-1.7.4l-1.2 1.2a15 15 0 0 1-5.8-5.8L9 9.2a1.7 1.7 0 0 0 .4-1.7l-1-3.3A1.7 1.7 0 0 0 6.7 3Z"/></svg><span>+38 (067) 429-05-79</span></a>
+<button class="menu-toggle round" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Меню"><svg class="icon menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg><svg class="icon x" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+</div></header>
+<main id="main">
+<section class="hero" aria-label="Вивіска ArtMitin та вибрані роботи" aria-roledescription="Карусель">
+<ul hidden><li data-src="assets/images/artmitin-sign.webp" data-name="ArtMitin" data-kind="Візуалізація вивіски"></li>
+<li data-src="assets/images/baner2025%20%2824%29.jpg" data-name="AB Fitness" data-kind="Об’ємні літери"></li>
+<li data-src="assets/images/baner2025%20%2857%29.jpg" data-name="Döner" data-kind="Неонова вивіска"></li>
+<li data-src="assets/images/baner2025%20%2822%29.jpg" data-name="Family Market" data-kind="Оформлення фасаду"></li></ul>
+<div class="photo" data-slide="0"><img src="assets/images/artmitin-sign.webp" alt="Візуалізація вивіски ArtMitin" fetchpriority="high" width="1536" height="1024"></div>
+<div class="wrap hero-body">
+<div class="slogan">
+<p class="eyebrow">Дизайн <i></i> Виробництво <i></i> Монтаж</p>
+<h1>Зовнішня<br><em>реклама</em></h1>
+<p class="lead">Виготовляємо вивіски, об’ємні літери та LED-екрани для магазинів, закладів і офісів по всій Україні.</p>
+<div class="actions"><a href="contacts.html" class="btn primary discuss">Обговорити проєкт<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="btn outline" href="gallery.html"><svg class="icon grid" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Наші роботи</a></div>
+</div>
+<div class="hero-base">
+<div class="switch"><button class="round prev" type="button" aria-label="Попереднє фото"><svg class="icon back" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7"/></svg></button><button class="round next" type="button" aria-label="Наступне фото"><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><div class="meter" aria-hidden="true"><b>01</b><span></span>04</div></div>
+<a class="project" href="assets/images/artmitin-sign.webp" aria-live="polite"><span><b>ArtMitin</b><small>Візуалізація вивіски</small></span><span class="round"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span></a>
+</div></div></section>
+<section class="wrap block catalogue" id="services" data-limit="6">
+<div class="section-head"><h2>Наші послуги<sup>13</sup></h2>
+<div class="filters" role="group" aria-label="Фільтри"><button type="button" data-filter="all" aria-pressed="true">Усі</button><button type="button" data-filter="sign" aria-pressed="false">Вивіски</button><button type="button" data-filter="led" aria-pressed="false">LED-екрани</button><button type="button" data-filter="print" aria-pressed="false">Друк і розміщення</button><button type="button" data-filter="make" aria-pressed="false">Виробництво</button></div></div>
+<div class="grid"><article class="service" data-category="sign">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Об’ємні літери AM з контурним підсвічуванням на графітовому фасаді" src="assets/images/services/letters.webp"></div>
+<h3><a href="assets/images/services/letters.webp">Об’ємні літери<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Робимо окремі літери й логотипи для фасадів та інтер’єрів. Підбираємо глибину літер і спосіб підсвічування з огляду на відстань до глядача.</p><small>Акрил, LED-модулі</small></article>
+<article class="service" data-category="sign">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Силует чашки з помаранчевого та білого неону у вітрині" src="assets/images/services/neon.webp"></div>
+<h3><a href="assets/images/services/neon.webp">Неонові та комбіновані вивіски<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Відтворюємо контури логотипів, написи та ілюстрації для вітрин і фотозон. Поєднуємо неон з акриловими деталями.</p><small>Гнучкий неон, акрил</small></article>
+<article class="service" data-category="sign">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Підсвічений напис «КАВА» й помаранчеве кавове зерно над входом" src="assets/images/services/sign.webp"></div>
+<h3><a href="assets/images/services/sign.webp">Світлові вивіски<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Виготовляємо вивіски для магазинів, салонів та офісів. Узгоджуємо розмір напису, колір світіння та розташування на фасаді.</p><small>Акрил, світлодіоди</small></article>
+<article class="service" data-category="led">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Великий фасадний LED-екран із зображенням синьої та вогняно-помаранчевої хвилі" src="assets/images/services/led-screen.webp"></div>
+<h3><a href="assets/images/services/led-screen.webp">Повноколірні LED-екрани<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Встановлюємо вуличні екрани для показу відео, зображень і рекламних оголошень. Допоможемо вибрати розмір екрана під вашу локацію.</p><small>Повноколірні LED-модулі</small></article>
+<article class="service" data-category="print">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Вуличний сітілайт із підсвіченим постером апельсина" src="assets/images/services/citylight.webp"></div>
+<h3><a href="assets/images/services/citylight.webp">Сітілайти<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Виготовляємо підсвічені рекламні конструкції для пішохідних зон і зупинок. Постер можна замінити під час наступної кампанії.</p><small>Алюміній, скло</small></article>
+<article class="service" data-category="make">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Навіс АЗС з помаранчевим облицюванням і білою світловою смугою" src="assets/images/services/fuel-station.webp"></div>
+<h3><a href="assets/images/services/fuel-station.webp">Оформлення АЗС<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Підбираємо облицювання, вивіски та світлові елементи для навісу й фасаду в кольорах вашого бренду.</p><small>Алюмінієві панелі, LED</small></article>
+<article class="service" data-category="led">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Табло на фасаді показує час і температуру помаранчевими цифрами" src="assets/images/services/led-board.webp"></div>
+<h3><a href="assets/images/services/led-board.webp">Монохромні LED-табло<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Електронні табло для цін, рухомих рядків і коротких повідомлень. Визначаємо розмір символів залежно від відстані до табло.</p><small>Одноколірні LED-модулі</small></article>
+<article class="service" data-category="sign">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Круглий світловий короб із зображенням круасана біля входу до пекарні" src="assets/images/services/lightbox.webp"></div>
+<h3><a href="assets/images/services/lightbox.webp">Світлові короби<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Компактна вивіска з рівномірним підсвічуванням логотипа або напису. Підходить для невеликого фасаду чи місця біля входу.</p><small>Акрил, світлодіоди</small></article>
+<article class="service" data-category="print">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Широкоформатний принтер друкує помаранчевий візерунок на рулонному матеріалі" src="assets/images/services/wide-print.webp"></div>
+<h3><a href="assets/images/services/wide-print.webp">Широкоформатний друк<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Друкуємо банери, плакати та зображення для вітрин. Підготуємо макет під розміри вашого носія.</p><small>Банерне полотно, самоклейна плівка</small></article>
+<article class="service" data-category="print">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Придорожній білборд із рекламою спортивного взуття та зовнішніми світильниками" src="assets/images/services/billboard.webp"></div>
+<h3><a href="assets/images/services/billboard.webp">Оренда рекламних носіїв<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Допомагаємо підібрати майданчик для розміщення реклами. Для уточнення доступних місць повідомте місто й бажані дати.</p><small>Білборди, банерні площини</small></article>
+<article class="service" data-category="make">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Фреза верстата вирізає контур деталі з помаранчевого акрилу" src="assets/images/services/milling.webp"></div>
+<h3><a href="assets/images/services/milling.webp">Фрезерування та гравіювання<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Вирізаємо елементи вивісок і декоративні деталі за макетом. Для розрахунку потрібні розміри, матеріал і кількість деталей.</p><small>Алюміній, листові матеріали</small></article>
+<article class="service" data-category="make">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Рельєфна літера А на листі пластику в рамі для вакуумного формування" src="assets/images/services/forming.webp"></div>
+<h3><a href="assets/images/services/forming.webp">Вакуумне формування<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Формуємо об’ємні елементи з пластику для логотипів, рекламних виробів і декоративних конструкцій.</p><small>Листовий пластик</small></article>
+<article class="service" data-category="make">
+<div class="cover"><img loading="lazy" width="1200" height="800" alt="Вулична лавка з дерев’яними планками та підсвічуванням під сидінням" src="assets/images/services/bench.webp"></div>
+<h3><a href="assets/images/services/bench.webp">Міські меблі<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+<p>Виготовляємо елементи благоустрою для громадських просторів, зокрема лавки з інтегрованим освітленням.</p><small>Алюміній, LED-підсвічування</small></article></div>
+<div class="load"><button type="button" class="btn more"><svg class="icon plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg> Показати ще</button><span role="status"></span></div></section>
+<section class="feature"><div class="wrap block"><div class="section-head"><h2>Вибрані роботи</h2><a href="gallery.html" class="under">Усе портфоліо<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+<div class="grid"><a class="tile" data-category="sign" href="assets/images/baner2025%20%2835%29.jpg">
+<img src="assets/images/baner2025%20%2835%29.jpg" loading="lazy" alt="Об’ємні літери та монограма для бару"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span><strong>Об’ємні літери та монограма для бару</strong></a>
+<a class="tile" data-category="light" href="assets/images/baner2025%20%2848%29.jpg">
+<img src="assets/images/baner2025%20%2848%29.jpg" loading="lazy" alt="Вечірнє освітлення біля басейну"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span><strong>Вечірнє освітлення біля басейну</strong></a>
+<a class="tile" data-category="sign" href="assets/images/baner2025%20%2821%29.jpg">
+<img src="assets/images/baner2025%20%2821%29.jpg" loading="lazy" alt="Білий логотип на зеленому панно"><span class="zoom"><svg class="icon expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/></svg></span><strong>Білий логотип на зеленому панно</strong></a></div></div></section>
+<section id="about" class="wrap block story">
+<div><p class="eyebrow">Про ArtMitin</p><h2>Від ескізу <br>до монтажу</h2></div>
+<div><p>Покажіть нам фасад і розкажіть, звідки має бути видно вивіску. Запропонуємо розмір літер, матеріал та освітлення. Після погодження макета виготовимо й встановимо конструкцію.</p>
+<a href="about.html" class="under">Більше про компанію<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></section>
+<section class="callout" id="contacts"><div class="wrap">
+<div><h2>Обговоримо проєкт?</h2><p>Надішліть фото місця та приблизні розміри. Підкажемо, з чого почати.</p></div>
+<a href="contacts.html" class="btn ink">Зв’язатися з нами<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></section>
+</main>
+<footer><div class="wrap">
+<div class="foot-row"><a class="brand" href="index.html" aria-label="ArtMitin — головна"><svg class="mark" aria-hidden="true" viewBox="0 0 57 34" fill="currentColor"><path d="M0 32 15 2h9l5 11 5-11h8l15 30H47L38 13l-5 11h-8L19 13l-9 19Z"/><path d="M16 32l4-8 4 8zm18 0 4-8 4 8z"/></svg>ArtMitin</a><nav aria-label="Навігація внизу сторінки"><a href="#services">Послуги</a>
+<a href="gallery.html">Портфоліо</a>
+<a href="video-gallery.html">Відео</a>
+<a href="about.html">Про нас</a>
+<a href="contacts.html">Контакти</a></nav><a class="number" href="tel:+380674290579">+38 (067) 429-05-79</a></div>
+<div class="fine"><span>© <span class="year">2026</span> ArtMitin</span><a href="viber://chat?number=%2B380674290579">Viber</a><a href="https://www.instagram.com/backlight949/" target="_blank" rel="noopener noreferrer">Instagram <svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+</div></footer>
+<dialog class="viewer" aria-label="Перегляд фото">
+<div class="stage"><button class="round close" aria-label="Закрити" type="button" autofocus><svg class="icon x" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><img class="big" alt=""><div class="switch"><button class="round prev" type="button" aria-label="Попереднє фото"><svg class="icon back" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7"/></svg></button><button class="round next" type="button" aria-label="Наступне фото"><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></div></div>
+<div class="caption" aria-live="polite"><b></b><span></span></div>
+<div class="detail" hidden><p></p><small></small><a href="contacts.html" class="btn primary">Обговорити проєкт<svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></dialog>
+<dialog class="talk" id="talk" aria-labelledby="talk-title"><button class="round close" aria-label="Закрити" type="button" autofocus><svg class="icon x" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><h2 id="talk-title">Обговорити проєкт</h2>
+<p>Оберіть зручний спосіб зв’язку з ArtMitin.</p><div class="methods">
+<a href="tel:+380674290579"><svg class="icon phone" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.7 3H4.5A1.5 1.5 0 0 0 3 4.7c.8 8.5 7.8 15.5 16.3 16.3a1.5 1.5 0 0 0 1.7-1.5v-2.3a1.7 1.7 0 0 0-1.2-1.6l-3.3-1a1.6 1.6 0 0 0-1.7.4l-1.2 1.2a15 15 0 0 1-5.8-5.8L9 9.2a1.7 1.7 0 0 0 .4-1.7l-1-3.3A1.7 1.7 0 0 0 6.7 3Z"/></svg><span>Зателефонувати<b>+38 (067) 429-05-79</b></span><svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+<a href="viber://chat?number=%2B380674290579"><svg class="icon chat" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 19 3 21l1-5a9.5 9.5 0 1 1 3 3ZM8 10h8m-8 4h5"/></svg><span>Написати у Viber<b>+38 (067) 429-05-79</b></span><svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+<a href="https://www.instagram.com/backlight949/" target="_blank" rel="noopener noreferrer"><svg class="icon inst" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8q5 0 5 5v8q0 5-5 5H8q-5 0-5-5V8q0-5 5-5Zm8 9a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM17.4 6.5h.1v.1h-.1Z"/></svg><span>Instagram<b>@backlight949</b></span><svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+<button class="copy-phone" type="button"><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 8h9q2 0 2 2v9q0 2-2 2h-9q-2 0-2-2v-9q0-2 2-2ZM15 4v-1H5Q3 3 3 5v10h1"/></svg><span aria-live="polite">Скопіювати номер</span></button>
+</div></dialog>
+</body></html>
